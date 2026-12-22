@@ -27,13 +27,13 @@ Two whole workflows are for public repositories, where GitHub's runners cost not
 | Workflow | What it does |
 | --- | --- |
 | `shared-checks.yml` | Runs [six kinds of check](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/checks.md), and one for the documentation |
-| `shared-review-and-merge.yml` | Has Claude review a pull request once its checks have passed, and merges it by rebase if the review approves |
+| `shared-review-and-merge.yml` | Has Claude [review](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/review-and-merge.md) a pull request once its checks have passed, and merges it by rebase if the review approves |
 
-This repository calls them too: copy [`checks.yml`](.github/workflows/checks.yml), [`review-and-merge.yml`](.github/workflows/review-and-merge.yml) and [`land.toml`](.github/land.toml), and in the workflows put `AlgoDevelopment/agent-infrastructure-operations/.github/workflows/...@main` in place of `./.github/workflows/...`. The job that calls the checks has to be named `checks`. The review needs the secret `ANTHROPIC_API_KEY`.
+This repository calls them too: copy [`checks.yml`](.github/workflows/checks.yml), [`review-and-merge.yml`](.github/workflows/review-and-merge.yml) and [`land.toml`](.github/land.toml), and in the workflows put `AlgoDevelopment/agent-infrastructure-operations/.github/workflows/...@main` in place of `./.github/workflows/...`. The job that calls the checks has to be named `checks`. The review needs the secret `ANTHROPIC_API_KEY`, and the settings of the repository have to allow merging by rebase.
 
 A pull request from a fork gets the checks and nothing else: no key, no review and no merge. A person looks at it.
 
-A merge by the workflow starts no other workflow, because GitHub does not let it. So the branch clean-up here also runs once a day.
+A merge by the workflow starts no other workflow, because GitHub does not let it. So the branch clean-up, the checks and the tests here also run once a day. In your repository, give a timer too to each workflow that waits for a push to the main branch or for a closed pull request, such as the one that makes releases. `main-guard` needs none: it looks for a push that came without a merged pull request, and it works only on a push.
 
 If the workflow cannot review, for example because the credit is used up, or cannot merge, because the change is to a workflow, the agent that opened the pull request does it from its session with [`common/tools/land.py`](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/land.md).
 
@@ -43,7 +43,7 @@ If the workflow cannot review, for example because the credit is used up, or can
 
 ## Change it
 
-- **Take a newer version:** `python3 common/tools/pins.py set common main` moves the submodule and every action together. Read what changed there first.
+- **Take a newer version:** `python3 common/tools/pins.py set common main` moves the submodule, every action and the shared workflows together. Read what changed there first.
 - **Use another tool:** add `actions/<name>/action.yml` like the ones here, and a row above.
 - **Keep the wiki true:** after a change of something that its pages describe, bring them level with the same tool.
 - **Test:** `python3 common/tools/pins.py check common` and `python3 -m pytest -q`, which needs pytest and PyYAML.

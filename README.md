@@ -11,6 +11,8 @@ Looking for tools for your own repositories? Use the common repository. It has m
 | `actions/release` | Checks that a pull request leaves every part ready to release, and makes the releases after it merges | [release](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/release.md) |
 | `actions/branch-cleanup` | Deletes branches that are done with | [branch clean-up](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/branch-cleanup.md) |
 | `actions/main-guard` | Opens an issue when a push reaches the main branch without a merged pull request | [main guard](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/main-guard.md) |
+| `actions/review` | Has Claude look for the reason why a pull request must not merge | [review and merge](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/review-and-merge.md) |
+| `actions/merge` | Merges a pull request once the review and every check have passed | [review and merge](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/review-and-merge.md) |
 
 Each action only calls the common one of the same name and hands on its settings. A workflow uses it like this:
 

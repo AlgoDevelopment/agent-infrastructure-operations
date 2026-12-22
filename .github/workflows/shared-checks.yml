@@ -1,0 +1,38 @@
+# Runs the six kinds of check that a merge needs, and one for the documentation.  Repositories call it from a job named `checks`.
+# Guide: https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/checks.md
+name: shared checks
+
+on:
+  workflow_call:
+    inputs:
+      install:
+        description: What types and tests need besides their own tool, as pip takes it, one on each line.
+        type: string
+        default: ""
+
+permissions: {}
+
+jobs:
+  check:
+    name: ${{ matrix.kind }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [build, types, tests, lint, secrets, security, docs]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          submodules: true
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: Level5Factory/common-agent-infrastructure-operations/actions/check@4acd8545fd7c4a600fc1ff91cf5c9c20fe253074
+        with:
+          kind: ${{ matrix.kind }}
+          install: ${{ inputs.install }}

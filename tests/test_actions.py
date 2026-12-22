@@ -1,5 +1,7 @@
-"""Each action here is the common action of the same name, with the same settings, all handed on."""
+"""Each action here is the common action of the same name, with the same settings, all handed on.  And the workflows let nobody from
+outside spend the key or merge."""
 import pathlib
+import tomllib
 
 import pytest
 import yaml
@@ -27,3 +29,49 @@ def test_an_action_hands_every_setting_to_the_common_one(name):
     assert step['with'] == {k: '${{ inputs.%s }}' % k for k in common['inputs']}
     handed = {k: v['value'] for k, v in ours.get('outputs', {}).items()}
     assert handed == {k: '${{ steps.%s.outputs.%s }}' % (step.get('id'), k) for k in common.get('outputs', {})}
+
+
+WORKFLOWS = {p.name: read(p) for p in sorted(ROOT.glob('.github/workflows/*.yml'))}
+JOBS = [(name, job) for name, flow in WORKFLOWS.items() for job in flow['jobs']]
+INSIDE = 'github.event.pull_request.head.repo.full_name == github.repository'
+
+
+def test_the_readme_lists_every_shared_workflow():
+    text = (ROOT / 'README.md').read_text(encoding='utf-8')
+    assert [n for n in WORKFLOWS if n.startswith('shared-') and '`%s`' % n not in text] == []
+
+
+@pytest.mark.parametrize('name', WORKFLOWS)
+def test_nobody_from_outside_starts_a_workflow_that_has_rights(name):
+    """Somebody without rights here can open a pull request, an issue or a comment.  Of those, only the first starts anything, by the
+    event for which GitHub gives a fork no secrets and a token that can only read."""
+    on = WORKFLOWS[name][True]                                                    # YAML reads the word `on` as true
+    assert set(on) <= {'pull_request', 'push', 'schedule', 'workflow_call', 'workflow_dispatch'}
+
+
+@pytest.mark.parametrize('name, job', JOBS)
+def test_a_job_with_a_key_or_with_rights_leaves_forks_alone(name, job):
+    flow, does = WORKFLOWS[name], WORKFLOWS[name]['jobs'][job]
+    rights = does.get('permissions', flow.get('permissions'))
+    assert isinstance(rights, dict)
+    if 'uses' in does:                                                            # the workflow that it calls is looked at itself
+        assert does['uses'].startswith('./.github/workflows/')
+    elif 'write' in rights.values() or 'secrets.' in str(does):
+        first = flow['jobs'][does['needs']] if 'needs' in does else does
+        assert INSIDE in first['if'] and ('needs' not in does or does['if'] == "needs.%s.outputs.verdict == 'approve'" % does['needs'])
+
+
+def test_a_session_merges_by_the_same_rules_as_the_workflow():
+    jobs = WORKFLOWS['shared-review-and-merge.yml']['jobs']
+    review, merge = jobs['review']['steps'][-1]['with'], jobs['merge']['steps'][-1]['with']
+    land = tomllib.loads((ROOT / '.github/land.toml').read_text(encoding='utf-8'))
+    assert (land['method'], land['person'], merge['by-hand']) == (merge['method'], [], 'none')
+    assert [land[k] for k in ('light', 'trusted', 'generated')] == [review[k].split() for k in ('light', 'trusted', 'generated')]
+
+
+def test_every_kind_has_the_job_that_checks_it():
+    flow = WORKFLOWS['shared-review-and-merge.yml']
+    named = dict(line.split(': ') for line in flow['env']['CHECKS'].splitlines())
+    (caller,) = WORKFLOWS['checks.yml']['jobs']
+    kinds = WORKFLOWS['shared-checks.yml']['jobs']['check']['strategy']['matrix']['kind']
+    assert named == {kind: '%s / %s' % (caller, kind) for kind in kinds if kind != 'docs'} and len(named) == 6

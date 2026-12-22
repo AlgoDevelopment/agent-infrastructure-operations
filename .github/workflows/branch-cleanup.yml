@@ -3,6 +3,8 @@ name: branch clean-up
 on:
   pull_request:
     types: [closed]
+  schedule: # a merge by a workflow starts no other one
+    - cron: "23 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,8 +24,8 @@ jobs:
       issues: read
       pull-requests: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
+          fetch-depth: 0 # zizmor: ignore[artipacked] -- it deletes with the credentials
       - uses: ./actions/branch-cleanup

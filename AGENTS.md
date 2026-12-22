@@ -1,3 +1,9 @@
+# For agents
+
+- Everything here is public, and so are pull requests, reviews, comments and the logs of workflows. Nothing private goes into any of them. Before each push and each post, make the [three checks](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/going-public.md).
+- Work on a branch, rebase it on `main`, and open a pull request. If the checks pass and the review approves it, it merges by itself: see [Checks, review and merge](README.md#checks-review-and-merge). Never push to `main`.
+- An action here has the settings of the common action, and nothing of its own. A change to a tool goes to the common repository.
+
 <!-- OPENWIKI:START -->
 
 ## OpenWiki

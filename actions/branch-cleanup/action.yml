@@ -4,6 +4,9 @@ inputs:
   config:
     description: The settings file, from the root of the repository.
     default: .github/branch-cleanup.toml
+  settings:
+    description: Settings in TOML, for an organization that sets them in one place. The settings file changes only what it names.
+    default: ""
   dry-run:
     description: Set to "true" to list what would be deleted and delete nothing.
     default: "false"
@@ -13,8 +16,9 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: Level5Factory/common-agent-infrastructure-operations/actions/branch-cleanup@2de09c6a0359c300b1cc83eb8dbc7f3717e9d955
+    - uses: Level5Factory/common-agent-infrastructure-operations/actions/branch-cleanup@bfb2c29b2715e70144d9049ba0e155b72cdd1c7d
       with:
         config: ${{ inputs.config }}
+        settings: ${{ inputs.settings }}
         dry-run: ${{ inputs.dry-run }}
         token: ${{ inputs.token }}

@@ -4,6 +4,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  schedule: # a merge by a workflow starts no other one, so main is checked once a day
+    - cron: "41 4 * * *"
 
 permissions:
   contents: read

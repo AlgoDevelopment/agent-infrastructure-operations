@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:40550de0dac68a591a89ff509d295f2e4a4f239b6e7e54ca1ac310eaa50646d3",
+  "claims": [
+    {
+      "id": "claim_93afc420d5f34dbc909641285d51c3cb",
+      "statement": "The release action fixes the version of the common tool by naming a full commit of the common repository.",
+      "evidence": [
+        {
+          "resource": "repo://actions/release/action.yml#L13-L20",
+          "version": "repo-lines-v1:sha256:531bb01015c3472caf67cfc7b674516d25beddf535683d033681bf3e100cb1f9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTViMjVhNzg2YzQ3YmVjODc0MTAzODlhMDFhOGQ5MDRiYWRmZWI2ZjlhNWMyYTc1YjI2ZWNlMWIwMzJjODliZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTE1YmExYmFiZmZkMmY1ZDgwMDlhOWYzMjUyNDBhYTNjYWY3Y2M2OWNhOWVlMjE5YzRjZWJlZWYxZmJiNDFkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDA2MjkwYzc3OTE5ZjhkYjY3NDQ3YmM1NmM0NjJlNTA4MDg3MjgyZjQ0OGVmNDlmOTcxNjI1NmM4YWVmYTUzNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_54cbfa7236114a08b57007a99228e85c",
+      "statement": "On a pull request the test workflow runs pins.py check on the submodule common, which it checks out.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/test.yml#L3-L24",
+          "version": "repo-lines-v1:sha256:2e466a54d8a5ec14307bd919508477e702950a85f00c2467d6ee04e3a345c314:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NmRjNDgxNDlmNWE4M2QxZWQ2ZGJiMzliYmM3ZTJiOTAyYWEzZDM0ZDZiZDVhZTRiMjkxYjY4ZGYwY2E3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzMDk4ZTZkMjNhZTIzNGNkZDExZDMyMDhhYzRlODhkOWFhNDAzYjM2Y2FiYjcwN2FlMjg3M2ZmNWZhZTM0YjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzZDY4YjY1NjZkNDkxNTEwOWZhOWI1ZjY3YTM3N2ZjOTk1YWY3ZDI2MTZjMTBmMzE2YTIyOGVmNWY0NDk1ZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1NDUwZjY2YWY2YjkyZGQ3NzZlYjRiMjUxNTlhODI0YzFiN2I4ZDRjMDZhZTg1NWI3M2NhNDE5NGNkNWVjNzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bce75ffa84e94445829d0a9ffc40e820",
+      "statement": "A new folder under actions/ that has an action.yml is found by the tests without being named in them.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L7-L22",
+          "version": "repo-lines-v1:sha256:03f1c5488aa1ecff4a6004276cee4672892ca498b2e0e54aa66cd4284bf50614:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBkYmY2NzYwYmNiNTU5MDU3NDc5ZDQyMGYyOTg0ZGE4ODBlYjhiM2Q5NzE0ZDM2N2ZhYjdhZjczZTNiNGZjMzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzYmU1M2NkOTQ0MzYxMTkzMGFkZmIyZWVkMzNlZDVkNzU3MDA0ZWVjMjY5MDE4MzBkYWQyZTcyYWQ3Y2Y4NTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE2MGVhNzI3NDE0MWMwY2FiYzQ1M2M4ZjI1MmQwYTQxMzkxNjk5N2I0ODc5OWZhZDFlMDdiYjQwOTJhZTI2OTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ5YTIwNWEyYTNmNTJmYjM3OTJhYmY2YTJiNzdjYjRlYTk3NmJjZjhiNmQxZjkwYmZhM2RkNmJhZWY1ZjcyMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b91ca49f430d4a4b848be6b5471b9f10",
+      "statement": "A setting whose name, description or default differs from the common action fails the test.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L21-L27",
+          "version": "repo-lines-v1:sha256:90b98b016934a1dfc282598ac8ee96cde74efb69deb16caf653d2b0387ae86e2:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDM4OThiMmNlZmE0ZmJiN2VhZWVkODM0OWZlZjZiNGQ3ZDJmNmJiZTZkZWIyYzA2NGRiNWM4ZjA2YTUwMGNjMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjcyMWMyN2UxMjcxZjk4OTg5MDViYzI0YTc2MmVhNmZmN2RlOTllNzJhZjBiNzJlNzk5OWM0Y2IwNGYwNjZhOCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:36:11.390Z"
+  }
+}

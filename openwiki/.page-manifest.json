@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/new-version.md": {
+      "pageVersion": "sha256:40550de0dac68a591a89ff509d295f2e4a4f239b6e7e54ca1ac310eaa50646d3",
+      "completedBy": "coding-agent",
+      "completedRunId": "eb170cc5-ceac-41bc-90c7-b77282547bf3",
+      "gitHead": "9b6e9d7342345bb2e1a149aa1b460f97079dd984",
+      "sourceFingerprint": "sha256:92fa29be7914fadc345cb6a1ad10488602eee37fe852526c2772aad10bf92452"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:c4083c2b68facecb02d94c578597dd648cae65ebfefce26d6bcdb7ec5127d979",
+      "completedBy": "coding-agent",
+      "completedRunId": "eb170cc5-ceac-41bc-90c7-b77282547bf3",
+      "gitHead": "9b6e9d7342345bb2e1a149aa1b460f97079dd984",
+      "sourceFingerprint": "sha256:92fa29be7914fadc345cb6a1ad10488602eee37fe852526c2772aad10bf92452"
+    },
+    "/openwiki/settings.md": {
+      "pageVersion": "sha256:cef1bce5b2249c1459071fe7e230459e696547a3201e7f9e4fd9fa6020ff8e0a",
+      "completedBy": "coding-agent",
+      "completedRunId": "eb170cc5-ceac-41bc-90c7-b77282547bf3",
+      "gitHead": "9b6e9d7342345bb2e1a149aa1b460f97079dd984",
+      "sourceFingerprint": "sha256:92fa29be7914fadc345cb6a1ad10488602eee37fe852526c2772aad10bf92452"
+    },
+    "/openwiki/tests.md": {
+      "pageVersion": "sha256:3ecf23e735ed5a9f2a3e8cf8135f57c7741b4cd2ceb2301f669f208d01b6b929",
+      "completedBy": "coding-agent",
+      "completedRunId": "eb170cc5-ceac-41bc-90c7-b77282547bf3",
+      "gitHead": "9b6e9d7342345bb2e1a149aa1b460f97079dd984",
+      "sourceFingerprint": "sha256:92fa29be7914fadc345cb6a1ad10488602eee37fe852526c2772aad10bf92452"
+    },
+    "/openwiki/use-an-action.md": {
+      "pageVersion": "sha256:b412f9ddf685054cfe7b19f3fd6b2e453b5f497cf7b39b1f9625e8e09866af76",
+      "completedBy": "coding-agent",
+      "completedRunId": "eb170cc5-ceac-41bc-90c7-b77282547bf3",
+      "gitHead": "9b6e9d7342345bb2e1a149aa1b460f97079dd984",
+      "sourceFingerprint": "sha256:92fa29be7914fadc345cb6a1ad10488602eee37fe852526c2772aad10bf92452"
+    }
+  }
+}

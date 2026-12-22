@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cef1bce5b2249c1459071fe7e230459e696547a3201e7f9e4fd9fa6020ff8e0a",
+  "claims": [
+    {
+      "id": "claim_0b4eab40f2764bf4936ef71c4d9b220c",
+      "statement": "The merge action merges nothing until a check is named for each of build, types, tests, lint, secrets and security, and none is named by default.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L7-L9",
+          "version": "repo-lines-v1:sha256:77ea9d63859bca1d17f4e50c8cb08b11217607ea948588dd1acf6a59d0ac2455:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzIxMmMwMzRkNDM2NDhkMWIwZTNlY2RiMTdmZDVkMmMyM2FiM2RiNGY5NmY0MTQ0MGYyMmRjYWJjYWJiYmQ5MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY2YTMzZDc5Yjk2NmUzNzNlYWNiZDE2Yjc1NGMwYzJiMzJlYmE1ZmRkNWJhMzhmOWY2NzkyODg3NGY2ZjViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWIxMTBjZjA0MzE0YTBmNWViZTE0NWNlNjk5NTNhZWMxMzQ4ZGNhYzEwYmQ3NTQ3YzVlN2UyN2EyNjgzNjlhNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2RjNjcyMWNhNDcyN2IzMmVhMTMxNmNmMjMwMzk0OTFmY2UwYmE0OWU1MzE2NTRlMWI0YmMxYzBmNjMxYWI4MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2fdd98c320f445988387cb9e276b9ebf",
+      "statement": "The merge action squashes unless another method is set.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L4-L6",
+          "version": "repo-lines-v1:sha256:ab110cf04314a0f5ebe145ce69953aec1348dcac10bd7547c5e7e27a268369a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGMxM2E4ZjRkN2NlNTJkMTU4MzRjYzIzMDY3NDFhYTljN2NlMTE0NWE4NTBmZTU3YjNhOTBhN2M1YTczYzZjYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU5Yzc3M2Y0ODVlZDM5ODE2MWNiY2RmMTUxMDAwNzRmM2FmMTNiOTU2OGZkY2UwNGEwNmY2Yjc2OGU3NzBmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY0OGRkZGQwMmQ0OTU5MjIxZmY2NWQ2ZjIxMTA0ZDdiYzE0MzJjYzQzODFmNjI0ODQ5OTBkZWNlM2MwZjdiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzdlYTlkNjM4NTliY2ExZDE3ZjRlNTBjOGNiMDhiMTEyMTc2MDdlYTk0ODU4OGRkMWFjZjZhNTlkMGFjMjQ1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fb4bd73274544ed83bfbc0996aca879",
+      "statement": "The merge action leaves a pull request that changes more than 300 lines to a person, unless max-lines says otherwise.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L10-L12",
+          "version": "repo-lines-v1:sha256:7dc6721ca4727b32ea1316cf23039491fce0ba49e531654e1b4bc1c0f631ab80:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE0N2EyMzYzZDA2YTUzYmI1Zjk2ZDY4MWFmOWU3NWJjMDY2NjhlZDg2MDg2OGUwOWFjNThmMWFkMjIwOTM3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmUxNDAzOTY5MTdkMzExOGFjNjU2ZTY2N2FlMGYwNjgyMTQzYzI4YzUzNGUyZjcwMmRiNzA4ZmViYjZlMjQ5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzdlYTlkNjM4NTliY2ExZDE3ZjRlNTBjOGNiMDhiMTEyMTc2MDdlYTk0ODU4OGRkMWFjZjZhNTlkMGFjMjQ1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE1NDRiNjMxOWE4YWM5ZmNlNTY4YWQ3Yzg3NTQwOTFhNTc5NTkxMGU5OTRiMzlmMzFjOTVkYTBkMjQ0MGE4OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_568d956c87a54e908051f27abed381ac",
+      "statement": "The merge action leaves a pull request with the label hold alone, unless hold-label names another label.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L16-L18",
+          "version": "repo-lines-v1:sha256:a85bafd6ca80c0fcd1608f0e7292e137cc96053da8f5c6cdac15bb2bd9f27f2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGE0ZWVlNWI3N2FlMDNkNWIyNmY4ODdjMTQ4ODhhMDhiZGY5ZjFmZTU1ZmZkNmM1MTcwNzY4MmIyZGE4NDU0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYzNjY2MTBjOTA2M2FjY2FjNGExMWE4MWYzNDhkMTg0OGIyNmQyMzBjNmE1NGYzZjI3MmU5MjU0NWVjOTE2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTE1NDRiNjMxOWE4YWM5ZmNlNTY4YWQ3Yzg3NTQwOTFhNTc5NTkxMGU5OTRiMzlmMzFjOTVkYTBkMjQ0MGE4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJlNWEwZTRlNjcyMjI0YWY3M2M1Y2RlMDlkNzYwZWE1OTVjODI3ZWJmOWFlYThiZmE3N2I3YTk1ZTI1ZjBiZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5730fcff00344bc5a99377054ca22388",
+      "statement": "The merge action waits up to 1200 seconds for the other checks unless patience says otherwise.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L19-L21",
+          "version": "repo-lines-v1:sha256:d2e5a0e4e672224af73c5cde09d760ea595c827ebf9aea8bfa77b7a95e25f0be:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlMGY4ZmEyOTVkY2E5Mzc3ZjA0YTEwMjdlMjY4ZTdjNjRlNTM2OGNjOGEwNjE2NmNhYjU5ZGZkMTFjYmQ0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjA4ZGE5MWUzMjg2M2Y4MzEwYjU3YWI4ODk4ZjJiYzRhYmY4YTE4ODU1NzM0N2FkOTdkZWQzMjNjNzdiZWVjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTg1YmFmZDZjYTgwYzBmY2QxNjA4ZjBlNzI5MmUxMzdjYzk2MDUzZGE4ZjVjNmNkYWMxNWJiMmJkOWYyN2YyZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTljYzZiYmE3MGQ3YmU1YjgxNzdmM2IyYzA5MzY0ZDJkNDdiYTlkMDlhODJkM2M1Yjc0NTRhZjY3MjEzMTc2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4b0c143ee8a84dae9f47a5d324ef0f32",
+      "statement": "The verdict of the review is none when no key was given, and then nothing was reviewed.",
+      "evidence": [
+        {
+          "resource": "repo://actions/review/action.yml#L19-L22",
+          "version": "repo-lines-v1:sha256:d4d5335f0bd55bdd95f3c26c2ef9d1cde1ffcab378f57c3060e912bc90dbfe96:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGZmYzkyZThkMThmNmIxMjJhNzJhZjQ5MjRmYmQ3YzVmMmI2YWJmNGRjYmRmNDVkNjI4M2FlNmYxYmVlM2JiNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMwNTZlZTJiYjA0MzkzOWM5YmIxOTYxNTk0NzNmOTFmYjUyMGIwZWExODg3ZTU3ZmI4ODhjMWE5MzMzOTNmMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU3ZDg4ODY2MjAxY2YwYjA0ODk0Y2M1MmE1NGQzZGM3ZjVmODNlMDc3OTlmYzFiYzliODdkNTliNzYyOTE0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM1YzE0OTgxNzViYWM3NWM1OGUzZGUyMWUxZmZiMzMyODY5ZTA3ODEyNzk0ZmRmODRmMzNjZTQ4YzgwOTRkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_835af4e4832847c3bd66e4af7f252170",
+      "statement": "The key for the Claude API is used only when there is no token for a Claude subscription.",
+      "evidence": [
+        {
+          "resource": "repo://actions/review/action.yml#L4-L9",
+          "version": "repo-lines-v1:sha256:99eb7f93c41af4c067e74b1edd6a68b8b47f896d0066caced4065c616ffa565b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg2YTQ4NDA2NmEwMzVmNDFkMmE4NzUwYzkzNmU3ZmJkNjFlOWQxZWViOTcwYTg2ZGUxMjJiNjdmZDRlMmM1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY2YTMzZDc5Yjk2NmUzNzNlYWNiZDE2Yjc1NGMwYzJiMzJlYmE1ZmRkNWJhMzhmOWY2NzkyODg3NGY2ZjViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE3NTUyMjU5ODc4MDAxYjU4ZjBkMGQ1NjE2ZDliNDZhNzIxMDA0YzM5ZWU4ZTJkZGU4ZjFmMzYyMTQ3NjM0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJhNzkyODg0YmJiYjBhODc0MDgzOWRjNTg3NjA4MGQ1MWFmMmI1M2VjZDEzM2VhODBmYzY0OGExNmUyZWFkNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a6348dd52b1741cd9654d5058ee3f31c",
+      "statement": "The settings file of the branch clean-up is .github/branch-cleanup.toml unless config names another, and it changes only what it names of the settings given as text.",
+      "evidence": [
+        {
+          "resource": "repo://actions/branch-cleanup/action.yml#L4-L9",
+          "version": "repo-lines-v1:sha256:2dde57a169193b1743031626574a721212fa8a74ba7208488e5c422f7bd45813:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNiNTUwYmY5MWVlNDMyNmVhZGMyNzQ1Nzg0ODFjNDgyZDc2ODEwMDY2OGQzM2MxYjI1MWZjODJjMmRlOTMzZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY2YTMzZDc5Yjk2NmUzNzNlYWNiZDE2Yjc1NGMwYzJiMzJlYmE1ZmRkNWJhMzhmOWY2NzkyODg3NGY2ZjViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcyZTlhNWFlYzAyMjNlNzkwMmNlZThjNGEyMTZjYmVmNGExYzFmYjQ1ZTY1YmZiNGY5YjMyNGE2ODk5NjNjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjJkZjk1ZjcwZTc5ZmI3NTMyMTRkYTQ3OGMxZDkzYzJiMGE3NzVlMmEwODQ4MzgwZjU0YzgwYTk4NjZkZjMyZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5848deddae564591ae90c1154a0873c8",
+      "statement": "The main guard gives GitHub 60 seconds to connect a commit to its pull request unless patience says otherwise.",
+      "evidence": [
+        {
+          "resource": "repo://actions/main-guard/action.yml#L7-L9",
+          "version": "repo-lines-v1:sha256:005ffff59428173036294abe52dd476da60b44bcaf1166d4709e4128abbefdb6:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlMGY4ZmEyOTVkY2E5Mzc3ZjA0YTEwMjdlMjY4ZTdjNjRlNTM2OGNjOGEwNjE2NmNhYjU5ZGZkMTFjYmQ0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWIxYWRhYmRhZGRiZjgzMWFiZTEwYzAzMGY4Mjk0ZDM5ZWRmNjkwOGE4NmM0ZDQzYzQ2Mzk2ZTdjYzJjODkyMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmUxYTg4MTlkODU4YzdjYWU4YzJlNjRlZjMyNDEzNmQ1ZjUzYzVkNjU3Yjg0MDEwMWJiY2YzOTI1MTc5ZjcwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzIyZDNlMjc4MThjY2RjNDQ0Nzg3MDFmNzdkMzQ4NjQ0MjA4NjQ2ZTdmNDdiYjQwYjNiMmM4OTllZjRmNGFhMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_60d171e56ed14b159df3a4baa45f3e79",
+      "statement": "The release action reads .github/release-lines.toml unless config names another file.",
+      "evidence": [
+        {
+          "resource": "repo://actions/release/action.yml#L4-L6",
+          "version": "repo-lines-v1:sha256:f2be03885cd0d59a14354024c3a3a5ab10a0ad899634e5c409049c84143746d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNiNTUwYmY5MWVlNDMyNmVhZGMyNzQ1Nzg0ODFjNDgyZDc2ODEwMDY2OGQzM2MxYjI1MWZjODJjMmRlOTMzZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDdlODJkZTcyZDZmMDVjY2JiY2E2Yzc0MzUzMDcyYWUwODhlZDkwZGM5OGUxMmZhMjZmZWU0NWJlNjhjYmQwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDNlYjIzZDZjOGVmZmE5MWM0Njc0ZjkyOWQxYWM1Y2JiYmQwZGY5N2IwMWI4NjRlNTI4Yjc5Y2ZmM2QxYzIxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDczOTdlYmFjMzc3OTUzMjVmM2VjMmMyZmJlOGUxMGEyZWM4ZTY2MTMyZWU4NmVjNjY5MzMxZjE4ZjU5N2YyZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:36:11.390Z"
+  }
+}

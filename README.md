@@ -1,8 +1,32 @@
 # agent-infrastructure-operations
 
-Small, generic helpers for repositories that several people and agents work on together. Each helper reads its settings from the repository that uses it; this repository holds no one's settings.
+The shared tools that AlgoDevelopment's repositories use. The tools themselves are generic and live in [Level5Factory/common-agent-infrastructure-operations](https://github.com/Level5Factory/common-agent-infrastructure-operations). This repository chooses the ones that are used here, at one commit. Public workflows that belong to AlgoDevelopment alone go here too, when one is needed.
 
-Nothing is here yet. Helpers arrive by pull request, each with its tests, when a project needs them.
+Looking for tools for your own repositories? Use the common repository. It has more of them, and its guides.
+
+## What is used
+
+| Action | What it does | Guide |
+| --- | --- | --- |
+| `actions/release` | Checks that a pull request leaves every part ready to release, and makes the releases after it merges | [release](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/release.md) |
+| `actions/branch-cleanup` | Deletes branches that are done with | [branch clean-up](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/branch-cleanup.md) |
+| `actions/main-guard` | Opens an issue when a push reaches the main branch without a merged pull request | [main guard](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/main-guard.md) |
+
+Each action only calls the common one of the same name and hands on its settings. A workflow uses it like this:
+
+```yaml
+- uses: AlgoDevelopment/agent-infrastructure-operations/actions/branch-cleanup@main
+```
+
+`common/` is the common repository as a submodule, for running a tool by hand. GitHub Actions does not download submodules, so the actions name the same commit themselves.
+
+## Change it
+
+- **Take a newer version:** `python3 common/tools/pins.py set common main` moves the submodule and every action together. Read what changed there first.
+- **Use another tool:** add `actions/<name>/action.yml` like the ones here, and a row above.
+- **Test:** `python3 common/tools/pins.py check common` and `python3 -m pytest -q tests`, which needs pytest and PyYAML.
+
+A change to an action or a workflow reaches every repository that names `main` as soon as it merges. A person merges such a change.
 
 ## Licence
 

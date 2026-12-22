@@ -1,0 +1,20 @@
+name: Release
+description: Check that a pull request leaves every part ready to release, and make the releases that are due after it merges.
+inputs:
+  config:
+    description: The settings file, from the root of the repository.
+    default: .github/release-lines.toml
+  dry-run:
+    description: Set to "true" to say what would be released and release nothing.
+    default: "false"
+  token:
+    description: A token that may write contents. A check only needs to read them.
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - uses: Level5Factory/common-agent-infrastructure-operations/actions/release@2de09c6a0359c300b1cc83eb8dbc7f3717e9d955
+      with:
+        config: ${{ inputs.config }}
+        dry-run: ${{ inputs.dry-run }}
+        token: ${{ inputs.token }}

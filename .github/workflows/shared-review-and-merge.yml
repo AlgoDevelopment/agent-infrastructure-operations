@@ -1,0 +1,89 @@
+# Claude reviews a pull request of a public repository, and it merges once the review and all checks pass.
+# Guide: https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/review-and-merge.md
+name: shared review and merge
+
+on:
+  workflow_call:
+    secrets:
+      ANTHROPIC_API_KEY:
+        description: A key for the Claude API. Without it the review fails and says so, and an agent's session can do it instead.
+        required: false
+
+permissions: {}
+
+env:
+  CHECKS: |
+    build: checks / build
+    types: checks / types
+    tests: checks / tests
+    lint: checks / lint
+    secrets: checks / secrets
+    security: checks / security
+
+jobs:
+  review:
+    # Only for a branch of the repository itself, which nobody from outside can push.  GitHub gives a pull request from a fork no
+    # secrets, as long as the event is `pull_request`, so nothing else may start this.  And not in a private repository, where
+    # every minute is billed.
+    if: >-
+      github.event_name == 'pull_request'
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && !github.event.pull_request.draft
+      && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 45 # 20 of them may go by before all checks have finished
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: write
+      actions: read
+      checks: read
+      statuses: read
+    outputs:
+      verdict: ${{ steps.review.outputs.verdict }}
+    steps:
+      # no review where a check has failed
+      - uses: Level5Factory/common-agent-infrastructure-operations/actions/merge@4acd8545fd7c4a600fc1ff91cf5c9c20fe253074
+        with:
+          only-wait: true
+          checks: ${{ env.CHECKS }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - id: review
+        uses: Level5Factory/common-agent-infrastructure-operations/actions/review@4acd8545fd7c4a600fc1ff91cf5c9c20fe253074
+        with:
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
+          effort: medium
+          careful-effort: high # for a change to what runs checks, pins packages or tells agents how to work
+          light: | # what the wiki's tool writes, but not the page that agents read first
+            *openwiki/index.md
+            *openwiki/*/*.md
+            *openwiki/manifest.ai-xf.yaml
+            *openwiki/.*.json
+          light-model: claude-haiku-5-5
+          light-effort: high
+          generated: "*openwiki/.claims/*"
+          trusted: | # a commit on their main branches was reviewed there
+            Level5Factory/common-agent-infrastructure-operations
+            AlgoDevelopment/agent-infrastructure-operations
+
+  merge:
+    needs: review
+    if: needs.review.outputs.verdict == 'approve'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write # so that the merge closes the issues that it names
+      pull-requests: write
+      actions: read
+      checks: read
+      statuses: read
+    steps:
+      - uses: Level5Factory/common-agent-infrastructure-operations/actions/merge@4acd8545fd7c4a600fc1ff91cf5c9c20fe253074
+        with:
+          checks: ${{ env.CHECKS }}
+          method: rebase
+          by-hand: none # green checks and a passing review are enough for every file

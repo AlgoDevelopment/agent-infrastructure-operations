@@ -1,0 +1,26 @@
+name: review and merge
+
+on:
+  pull_request: # and never `pull_request_target`, which gives a pull request from outside the secrets
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  # a draft has a group of its own: its run does nothing, and must not cancel the one that starts when it is marked ready
+  group: review-and-merge-${{ github.event.pull_request.number }}${{ github.event.pull_request.draft && '-draft' || '' }}
+  cancel-in-progress: true
+
+jobs:
+  claude:
+    permissions: # as many as the called jobs have, or GitHub refuses to start them
+      contents: write
+      issues: write
+      pull-requests: write
+      actions: read
+      checks: read
+      statuses: read
+    uses: ./.github/workflows/shared-review-and-merge.yml
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

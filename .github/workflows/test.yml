@@ -1,3 +1,4 @@
+# What only this repository needs besides the shared checks
 name: test
 
 on:
@@ -9,20 +10,16 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  pins:
+    name: the actions and the submodule name one commit
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: true
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.11"
-      - run: pip install pytest==9.1.1 pyyaml==6.0.3
-      - name: The actions and the submodule name one commit
-        run: python common/tools/pins.py check common
-      - run: python -m pytest -q tests
+          persist-credentials: false
+      - run: python3 common/tools/pins.py check common
 
   # an action that calls another one is only really tried on GitHub
   try:
@@ -33,9 +30,10 @@ jobs:
       issues: read
       pull-requests: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
       - uses: ./actions/branch-cleanup
         with:
           dry-run: "true"

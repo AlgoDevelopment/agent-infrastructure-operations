@@ -13,7 +13,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: Level5Factory/common-agent-infrastructure-operations/actions/release@b3f112f3d210827023a917e73f412d4f0211873a
+    - uses: Level5Factory/common-agent-infrastructure-operations/actions/release@4acd8545fd7c4a600fc1ff91cf5c9c20fe253074
       with:
         config: ${{ inputs.config }}
         dry-run: ${{ inputs.dry-run }}

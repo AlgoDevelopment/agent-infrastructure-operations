@@ -13,7 +13,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: Level5Factory/common-agent-infrastructure-operations/actions/main-guard@2de09c6a0359c300b1cc83eb8dbc7f3717e9d955
+    - uses: Level5Factory/common-agent-infrastructure-operations/actions/main-guard@bfb2c29b2715e70144d9049ba0e155b72cdd1c7d
       with:
         note: ${{ inputs.note }}
         patience: ${{ inputs.patience }}

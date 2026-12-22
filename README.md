@@ -1,4 +1,4 @@
-# meta-helper-external
+# agent-infrastructure-operations
 
 Small, generic helpers for repositories that several people and agents work on together. Each helper reads its settings from the repository that uses it; this repository holds no one's settings.
 

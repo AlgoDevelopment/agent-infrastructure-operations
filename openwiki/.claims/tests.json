@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3ecf23e735ed5a9f2a3e8cf8135f57c7741b4cd2ceb2301f669f208d01b6b929",
+  "claims": [
+    {
+      "id": "claim_a1195ae363d04c389135e14f40bb6151",
+      "statement": "The test workflow runs on every pull request and on every push to the main branch.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/test.yml#L3-L6",
+          "version": "repo-lines-v1:sha256:fbfecf2304feab27170e285408645582d4b51b96a2a8bd73072a96c8628ec8a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBhODYxMTcyZTY0ZGVmN2E1NTAxN2ZlZDc5YzgyMTY4YzA2ZTc5ZGM2ZWE0YjQ4NWIwZmQ3ZjU3MDFjZDE1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDNkNjhiNjU2NmQ0OTE1MTA5ZmE5YjVmNjdhMzc3ZmM5OTVhZjdkMjYxNmMxMGYzMTZhMjI4ZWY1ZjQ0OTVkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UyNzQyMjRlOTgyODgxZDk4MWI4YWRkZmRkYzk4ODBiMmYxZDA3ODAzMTVkNzBkNWQ1MTkxYzc1Zjk1YTViMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_52f7b36c5e84497c928a4f21aa9a7f91",
+      "statement": "The test fails if the README does not hold the name of each action in backticks, in the form actions/<name>.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L9-L18",
+          "version": "repo-lines-v1:sha256:9e53d386825190241502e6e46db2ed4c56c52660287b89ba79a2f578d76cbf43:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZWQ5ZjIxMjE0ZGZiYTFjY2M1ODA4MDgyNzc4MmU1ODVlMWNhMDRmMDcwMjQ4YjU2ZDQ4NTQwOWU1ZDJlNmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzYTE1YTYzM2Y1NmI5YjgyYTYyZWNkOTcyNDk4ZjYwNmVhZjcyOTdjMjc0ZjYxODhiMDhiODkxYzdjN2I0YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlYjgxNDllMjcwYzFiNDJhYTJjOTE0MmIxYjFiOGU5YWZlYmI4MzgzODRkMmY0ZDhhNmZhYjFmMzVmYjkxZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNTkyY2YyNGZiZTIyNDhjMTU3YjFhYWVhMDBiZTllOWM5NDYzMjc5M2VhNTVlZGQzMGJjNjhmMGIzNTc0YWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_79749f594f294bfe9bf6a57879e9b679",
+      "statement": "The test of an action compares the common action's name, the inputs with their descriptions and defaults, the values handed on and the outputs.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L21-L29",
+          "version": "repo-lines-v1:sha256:866c39f66db6ba4f5d5e4cf2c30c5c90e3f6dd87c0c017d3ad456148a8e39c86:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMxNGQwMzEzNzlkODg1YjRjYjI4OWNmMTA0NWQzMDRkOWFhMTczODRiNDZhOGZhYjVkY2M0ZTJkMjI1NGU0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_22704c119e724b31af0527c4587ed894",
+      "statement": "An action with more than one step fails the test.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L21-L24",
+          "version": "repo-lines-v1:sha256:de3d77ab29a4c1f28ab06641b8ed474a947aa05ac7692410c665fd2bc7a44324:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkzMGE1OTI4ODk2NzgxZDIwNzgyOWRmYTZmZjc3YmEwMjFmMTc1N2IxZmM2ZDY4N2YyN2ZhZmRhMzdmZDhhMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTRmZmM3MzEyOGExNTNhYzgyNmRjMWQzYTBiZWE4MzkxZDhkMjJiNTExYThhMDM1OWI4NGI4YzBlNzA3MjYzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fb95230ec68a498b9e9661506e3358be",
+      "statement": "The job try runs the branch clean-up from the checked-out change with dry-run, and with a token that may only read.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/test.yml#L27-L41",
+          "version": "repo-lines-v1:sha256:3bb12845052250dcc972e3e49abc752465112bbf8f22d602da2c9d85b9a0f640:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MGRhMTVhNGZlNGQzZjdhZDA4ZmU5N2Q0MzY1MjQ3MDRiMzliYTJjZGQ2YzMyZDEyZWVhNzQ3ZTZiMjJkYjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NGY3MjdkZDA1MjlmNmI1MDBiNjYyZDc4MTAxOGIwYmM1ZWQ1NWRiYjQxNzFlOTY5YTg3MTE2Njg4YzNhZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkZGFkM2ZkN2ViNDQ0ZDQzZTEyNTZjYjM0ZjBlNzhkMzJkODY5MzNhYTEwNTczMWIyNjNiNDMzNDUxODg4MjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:36:11.390Z"
+  }
+}

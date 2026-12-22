@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b412f9ddf685054cfe7b19f3fd6b2e453b5f497cf7b39b1f9625e8e09866af76",
+  "claims": [
+    {
+      "id": "claim_7cbbcac3b8754ba1afd8bf506ebd1fe5",
+      "statement": "This repository's own branch clean-up runs when a pull request closes or when it is started by hand.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/branch-cleanup.yml#L3-L6",
+          "version": "repo-lines-v1:sha256:5ca0e249a9c6860016c294b0ef673274a1099dacc17c98963215d4b159f7f9c5:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2YyZmE3M2YwNzA0ODlkOTcyNGEwMjlkZmI1MDJhYTA4ODUwN2QwODU3OWJiYmNjOTRlZDkzNWMxYTA1MzMxNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWYxZDFhYjIxM2ZmMjU1MzU0NWY4ZjU0NmZhZjA3MDFlNGRhMzQ4MmUxOTc3N2E0YzNhNTgxNDVhMmMyZWRmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UyNzQyMjRlOTgyODgxZDk4MWI4YWRkZmRkYzk4ODBiMmYxZDA3ODAzMTVkNzBkNWQ1MTkxYzc1Zjk1YTViMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_02d27e817bf94a35be5ad9c0cb7a3dff",
+      "statement": "The branch clean-up job skips a pull request that comes from a fork.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/branch-cleanup.yml#L16-L17",
+          "version": "repo-lines-v1:sha256:ea0a8a126366c35dcd698d2416440003835b1da7413ca942f63f6bc0606d8e13:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzZiZDc3ZWE1ZmE2NmE1YWFlYWRkM2FjMzliMDBjY2M2NTFlNWY5MjVmOTQxZDI3ZTY1MGE4NDM1ZmQ5MDRlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQyYzc3NDJjNjI0MzA2ZjE3MWY2MDQ3YTAxNzA4OThiOTE5ZGVhNjRjMzIzMzgzY2ZjODkxODE3Njk5NDM4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2FhNzlhMzc3NjQ3OGQ5Y2U4ODc5YzA5MWY0NDYyZGU1MWJkZjZlM2EzNzQ1MDUzYTZhMTZlMDFjZGYwODk0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjhlYjY2ZGQwMjhjNjBlNWI1YjQwNjM2MmNhNDJhNWQ3Yzg2ZTQwNGFlY2NhODdiZmQ4NThkN2IzNWVmMDVhNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a39b40afe155433abc9bab0baba9f238",
+      "statement": "The branch clean-up job may write contents and may only read issues and pull requests, and it checks out the default branch with its whole history.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/branch-cleanup.yml#L20-L29",
+          "version": "repo-lines-v1:sha256:b7ecae23b124530fe4625a9e297184310b0b39bb74ff85a906c47bb96e9f49b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY1MTc0ZmQyNTVjZTU2NzBiNDc4YWYwNDZjZDQzYzY3MzRmMjA2NTljZDExMjM4NWY3NTMzMDc1ODNiZmNkZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5MmMwYjIzZDI0ZmY5ZjU0OWJkNzIzM2IyM2RmM2ExNWRlNmE5ODYxMGY3MjVkNTlhOGZlZmJmNzUwZDg0MDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI3ODgyNzZmY2NiYzg4MDg2MGI2NDdmNjRiZTBmYmNkNjY4NTZkYzlmNGQ0MmZjZjc4NTkwOTgxMGFjYmNmMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d10d3eb67cc745c392fd4f8eed0c08c7",
+      "statement": "With dry-run set to \"true\" the branch clean-up lists what would be deleted and deletes nothing.",
+      "evidence": [
+        {
+          "resource": "repo://actions/branch-cleanup/action.yml#L10-L12",
+          "version": "repo-lines-v1:sha256:22df95f70e79fb753214da478c1d93c2b0a775e2a0848380f54c80a9866df32d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2JjZjM0ZmFhMDUyYjk2MjJlZmI1NzJmOGY4MjcwODFiNzE4NDQxZDM5ZjllYTA1YmQ3NjhlMDgwMGY0Y2YyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNkNzU1MTg4Yzc3ZDc5NTFiMTg0NzllNzg0YjczNDA0N2VkMGEwZDZkZTlmODViMDlhNGU5MTZmZDRlN2YyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNmNGNmZWI4MDE5ZmRhNmVkNmFkMmNjNmM4YzRkNjMwNzU2Mjk1NDliZWJlNmMwZGQ3M2QwM2EwOTRkYjU3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzVmZDA3M2ZhNWIwYzJlZGEwMTQwMGQ0MjQ4NTZmNjc1Nzc4YzYzZTk0ZDU2ZjliMTI2YTNjNGVmMTU5ZTE5MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_52bf3ea138a0442da772ddba85d9d587",
+      "statement": "The merge action needs a token that may write contents and pull requests and read checks, statuses and workflow runs, and takes the job's own token unless another is given.",
+      "evidence": [
+        {
+          "resource": "repo://actions/merge/action.yml#L22-L24",
+          "version": "repo-lines-v1:sha256:59cc6bba70d7be5b8177f3b2c09364d2d47ba9d09a82d3c5b7454af67213176e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTAxMDlmNzBkYWViZTUyOTZjZGYxMDc1YWNjOTQ2ZWU2YjlkNjUwYzFhMTVlOGQ1ZDEyZTljMTgwNmM0YjJhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2JiM2FjOWM1MmJmM2Q1NDBkZGEzYmIyMTQzNzRlNTdiOGNlZTNjNmFhZWIzODJhMTIyYTA3MTlmOGU0N2MyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDJlNWEwZTRlNjcyMjI0YWY3M2M1Y2RlMDlkNzYwZWE1OTVjODI3ZWJmOWFlYThiZmE3N2I3YTk1ZTI1ZjBiZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM1YzE0OTgxNzViYWM3NWM1OGUzZGUyMWUxZmZiMzMyODY5ZTA3ODEyNzk0ZmRmODRmMzNjZTQ4YzgwOTRkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e1bf6b9569a64ef9925fe2c922aa4112",
+      "statement": "The main guard needs a token that may read pull requests and write issues.",
+      "evidence": [
+        {
+          "resource": "repo://actions/main-guard/action.yml#L10-L12",
+          "version": "repo-lines-v1:sha256:c22d3e27818ccdc44478701f77d348644208646e7f47bb40b3b2c899ef4f4aa0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTAxMDlmNzBkYWViZTUyOTZjZGYxMDc1YWNjOTQ2ZWU2YjlkNjUwYzFhMTVlOGQ1ZDEyZTljMTgwNmM0YjJhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2JiM2FjOWM1MmJmM2Q1NDBkZGEzYmIyMTQzNzRlNTdiOGNlZTNjNmFhZWIzODJhMTIyYTA3MTlmOGU0N2MyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDA1ZmZmZjU5NDI4MTczMDM2Mjk0YWJlNTJkZDQ3NmRhNjBiNDRiY2FmMTE2NmQ0NzA5ZTQxMjhhYmJlZmRiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM1YzE0OTgxNzViYWM3NWM1OGUzZGUyMWUxZmZiMzMyODY5ZTA3ODEyNzk0ZmRmODRmMzNjZTQ4YzgwOTRkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_68bd3a2060ee474d9b6ce6d7c8e7c710",
+      "statement": "The review action needs a token that may read the repository and its issues and write to pull requests.",
+      "evidence": [
+        {
+          "resource": "repo://actions/review/action.yml#L16-L18",
+          "version": "repo-lines-v1:sha256:fe7d88866201cf0b04894cc52a54d3dc7f5f83e07799fc1bc9b87d59b7629147:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTAxMDlmNzBkYWViZTUyOTZjZGYxMDc1YWNjOTQ2ZWU2YjlkNjUwYzFhMTVlOGQ1ZDEyZTljMTgwNmM0YjJhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2JiM2FjOWM1MmJmM2Q1NDBkZGEzYmIyMTQzNzRlNTdiOGNlZTNjNmFhZWIzODJhMTIyYTA3MTlmOGU0N2MyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjUwODM4M2NiOTE3YzYwZjQ5NzhlNDdlZGQ4NWYyMzJiOGVjYTcwMzhmYTI1OGVmMmE4ZmIzODdmZDc0NzQ5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmIxODVkOGM0NzVmODNkOTc0ZjNjZTgyYmM4MDUxZGI1ZGM4NDE1ZTBhNzc2ZWY4OGI3YWYyM2NmMmFhZTU2YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0caf2eb642c4419eaeca4215b187a4c1",
+      "statement": "The release action needs a token that may write contents, and one that reads them is enough for a check.",
+      "evidence": [
+        {
+          "resource": "repo://actions/release/action.yml#L10-L12",
+          "version": "repo-lines-v1:sha256:406290c77919f8db67447bc56c462e508087282f448ef49f9716256c8aefa537:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTAxMDlmNzBkYWViZTUyOTZjZGYxMDc1YWNjOTQ2ZWU2YjlkNjUwYzFhMTVlOGQ1ZDEyZTljMTgwNmM0YjJhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2JiM2FjOWM1MmJmM2Q1NDBkZGEzYmIyMTQzNzRlNTdiOGNlZTNjNmFhZWIzODJhMTIyYTA3MTlmOGU0N2MyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDczOTdlYmFjMzc3OTUzMjVmM2VjMmMyZmJlOGUxMGEyZWM4ZTY2MTMyZWU4NmVjNjY5MzMxZjE4ZjU5N2YyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM1YzE0OTgxNzViYWM3NWM1OGUzZGUyMWUxZmZiMzMyODY5ZTA3ODEyNzk0ZmRmODRmMzNjZTQ4YzgwOTRkNCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T13:36:11.390Z"
+  }
+}

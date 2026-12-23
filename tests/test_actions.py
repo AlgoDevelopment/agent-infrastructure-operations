@@ -76,3 +76,12 @@ def test_every_kind_has_the_job_that_checks_it():
     (caller,) = WORKFLOWS['checks.yml']['jobs']
     kinds = WORKFLOWS['shared-checks.yml']['jobs']['check']['strategy']['matrix']['kind']
     assert named == {kind: '%s / %s' % (caller, kind) for kind in kinds if kind != 'docs'} and len(named) == 6
+
+
+def test_a_timer_does_not_stand_in_a_file_with_checks():
+    """GitHub disables a workflow with a timer after 60 days without activity, and a pull request needs its checks all the same."""
+    on = {name: flow[True] for name, flow in WORKFLOWS.items()}
+    checks = [n for n in on if 'pull_request' in on[n] and (on[n]['pull_request'] or {}).get('types') != ['closed']]
+    assert 'checks.yml' in checks and [n for n in checks if 'schedule' in on[n]] == []
+    called = {job['uses'] for job in WORKFLOWS['daily.yml']['jobs'].values()}
+    assert 'schedule' in on['daily.yml'] and called == {'./.github/workflows/checks.yml', './.github/workflows/test.yml'}

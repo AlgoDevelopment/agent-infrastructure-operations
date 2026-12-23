@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:fcb2e6dce5189861cb5169105b97e94010062e77eb1a04272a85ba5da6bd9780",
+  "claims": [
+    {
+      "id": "claim_f21dd700e3e249e79f3fc6c183fb18b1",
+      "statement": "The review runs only for the event pull_request, for a branch of the repository itself, for a pull request that is no draft, and in a repository that is not private.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L24-L32",
+          "version": "repo-lines-v1:sha256:89d8ce2809f6ec88f57354bc8379fa38916cd28a84b74761e2bc28bb27a3efbb:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2YzZjFkYzQ2NDM0ZGE4ZGY5NTNkYTRlMmEyOTI3MjlmMjEzY2YwNjI5ZjhjNTJmZjMzM2JjODY3ZjVkOWMzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY1ZjFjYjhmY2ZiNTc2MDRiMGNjN2RiNmUyNGE0YzQ3M2IwMTcwOTNkMDJjNmVlYWQ3M2NmMDhhYzNkYTdiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjNiOTExN2MzMzhjMThmODc4ZTUxMGNhYzg0NTE5NDgyZDhiMWJkNzM2MDMyMjMwYjViN2EzZGJkYWZmNjdiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWM1ZDk5ODg1YzNmYmViY2Y5MDIxNmM3MzJkZGNjOGQ5Yjg4N2RjOTAzOTI5NmE3MjdhOTkyMGYwMmQzYWQ3MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_446bf8b8fe2e4bc8896edb7850544f8a",
+      "statement": "The merge runs only if the verdict of the review is approve, so it never runs for a pull request from a fork.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L25-L32",
+          "version": "repo-lines-v1:sha256:4cc4a1cc745100cf880484a48c632ff8bd632f8c385e5cf2a95c50523d2a5146:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM4ZGJiODhlZWIwOWQwZjU1MzgwMGZmMjhjZWQ4YWUwOTM5ZDZmN2ZiNzljYjAwNTYwMjI5ZmIxNzYyZTA3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY1ZjFjYjhmY2ZiNTc2MDRiMGNjN2RiNmUyNGE0YzQ3M2IwMTcwOTNkMDJjNmVlYWQ3M2NmMDhhYzNkYTdiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzU2NTRjYTM4MWYwNmRlZTkwMmMwY2I2ZjUzM2ZlYWQ4OTlhNGEzYTQyOWY2YmZhMzRmY2U3MGEzOTlkMzYwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWM1ZDk5ODg1YzNmYmViY2Y5MDIxNmM3MzJkZGNjOGQ5Yjg4N2RjOTAzOTI5NmE3MjdhOTkyMGYwMmQzYWQ3MCJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L72-L74",
+          "version": "repo-lines-v1:sha256:d5328e7f0902d5f80279520a15ff37ab768ac2e7493a5878e35cbe37ed882bd3:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYwMDU5ZmQ3N2JiNTY2YjFhYzQ4YTc2ZTNhZjQyMDY1NmY4OTQ1MTAwZGM0MjRkY2MyMTJkZTAzYzA2MDRiNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDUyNmQ5ZDY2ZTc3N2UxN2M0M2FhMTFiYTE3YjI4MWIwNDlhNjk1MTU1YmNhYmM3N2NjNGU0N2QwNGM5NWYxOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOThkNWIzOWE0MWU3Y2Y2OTcwM2ZiMTE0ODJlYTcyMjMyZTM3OTFhYzkxOThkZmEzMGNhYTE1Mjc2ZDAwMDMzMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTI1NDZmYjVjNzAyMTIxYWMzOWUyYjRmNGQ3N2I1M2YyODFjNjNjOTRiYTA0NDg2MTlmMTQxNTY2ZTdkN2E4YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d86a28a3f8e74545b8eb883412ab6000",
+      "statement": "Before the review, the workflow waits for the six named checks of a job called checks, and a failed check stops the review.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L14-L21",
+          "version": "repo-lines-v1:sha256:343aa97d978b369cbcafdc588d04f980d84e7d24245528dc6ad0ca9a8ab40589:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBhNTk0ZjM0YjdmMGVhNTczZGE3ODcwM2UyNzQ5MzBkYjcxOGM5NDJjYWYzYzA0MjUxNzU1ZjYyM2M2MGQ1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTFlYjMwMGEyNDMwNWJlMGNjNDU1NTNmYjg1NzFhN2E3NzM4YTRlZjMzZDFjYzA2NzAyNTU0MWViNzU0ZTQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDQyN2Y1MjQxYjVkYmYzZGM4Y2VmNmQ5MzAwNTU1NTI3ZDQ5YjIyNGE2ZjRmN2Q3ZTMzNTE2NmU0MGU4YWQyNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzU2NTRjYTM4MWYwNmRlZTkwMmMwY2I2ZjUzM2ZlYWQ4OTlhNGEzYTQyOWY2YmZhMzRmY2U3MGEzOTlkMzYwOCJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L44-L49",
+          "version": "repo-lines-v1:sha256:59906107b0ba16c84f05a65912ecd9f4edc616a80aa761d0aee08540a6f0415b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzg5OTkxMTAzZjZiYTg4OGUzZGU3NjUxYzVhMzA1Yzc3ZTU1NDc2NzczYWJhODM5NTkxZWNjNWJkMGYyYWIxZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWZiNDEzODBkNWMyNzVlZjM1ZDFmN2JhY2I1Y2QwMmM5NzJkNzQyYzFjNGMwOWIxZDM3OWVhNmJhZmY4ZjE0YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmM2YmJhZWI4MGZhY2QxZjBiMWRiMGRhMDgxNGM3NzU4NmQwMDk5Yzc2YzdmNDdiZWQ3Y2Y4ZjM3NDAwOTEwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTdmNTYwNDE4OThhOGEwMjZhMjYyZDViMzZhZDY0ZmRlMGI2NTc0ZjE2NzMzZjkyZjYyYzI4MzVhNzg5ZmM5NiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f505dc23f9f743bab1a245754401acc1",
+      "statement": "The shared checks run build, types, tests, lint, secrets, security and docs, each as a job of its own that may only read the repository.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-checks.yml#L15-L25",
+          "version": "repo-lines-v1:sha256:a47f101ba7c767ad3971d728701eccf4873a14ec70be0a90a6e049a4e2fb4a45:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwYmY1MGUyMDhkZDExM2IxNDFiZDQ5M2JhMjg2MzQ1OWQ1NmIzMzc2MjA3YzM5YjFiM2ZhOGFiN2E4ZTdjZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0MjdmNTI0MWI1ZGJmM2RjOGNlZjZkOTMwMDU1NTUyN2Q0OWIyMjRhNmY0ZjdkN2UzMzUxNjZlNDBlOGFkMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3YTA2NzNjOGIwNWMzNDA4NzVhZmVmNmRhOGZjNjVjNDA3YzQxODgzOTU2NjNiZTg0YjhhYjNjODkwZjljZTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa6028d63e7c48ba8e96226a274defff",
+      "statement": "This repository calls both shared workflows by a path in itself, from checks.yml and review-and-merge.yml.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/checks.yml#L16-L20",
+          "version": "repo-lines-v1:sha256:8436ea28facebeb6217456c7aaec88733b02ebcb60803aab48cf29b28e77bf60:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlkODAxNTRlZDQyZmM1Yzc3OWIxMzMxNTc4YjU4Yjg5YzgwMWVhY2U3NGYyNGNkNDhlYjRhMjM1Nzk0MGE5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzRkZGMzM2IxZDNjN2JhMjI4MjA5ZjYxYWEwMGYxYjY4MGUyMTE0NjliZmY1ZTE5OGFlMzI0NjNiNzQ2NDQzNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGZlMDIyYWYwZTBhNTVkNGI1NzJlMGMxNjJkYzc1MTNlZGYyYTgxODQzZDM3MTQ5ZmFjODllOGIyMmM0NTRlMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L15-L26",
+          "version": "repo-lines-v1:sha256:a9de2aa6fec030f56496655b85ba30c27fd3367cfd26942657ebfa605f71c15b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwZjdmNmY3MWRiZjk3ZDkzZjc3NDM0NmUxZWY2MmM1ZjUzMGRhOTA2YjMzZmE5NzIwNDU0MWM5MjhiZDc0MGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5NDk4YjMzMzJjMmZhMjA1NjczZDQxZDYwMjU3NGFkMzc1NGU5ZjQ1Y2Q2ZDE1N2U4N2ZjZTQ1NzNmMmExODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_46c4a927ea3148e68e68d7823ca0fcd4",
+      "statement": "An agent that merges with land.py needs a branch that stands on the newest main branch, which the workflow does not ask for.",
+      "evidence": [
+        {
+          "resource": "repo://.github/land.toml#L4-L6",
+          "version": "repo-lines-v1:sha256:27eb95afc51bc478b74938bdc26e197561ab3f65a9c5d91b5230f3049147366b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzRhMjUxNjEwYzIzNTRiOTU2YzRmMDZlM2I0NTg4MDE1NmZjMmRjMGU1ODQyZjcxNjE0OWMyYjQ0MmNjYjlkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk0MWQ1NTE2MmExZTkxNDNhNGQzNWEwNTc2Y2YwZWQ5MDljYWYzMjdjNjY1MTE2OGQxNDFlOTNkN2VkMWE1MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFhZGUzM2ZjODhiOWQzNTA0MTQyNzU2NWFlZDdmMTJmZjg0ODc4ZDMxYTYwMGY3YjFhM2U3ZjYzZDkyZjIzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQ3MDZhZjdiZmExYTI4ODUyYmY3NDY1M2VmNGJkOGYyNzQ3YTU1ZTJhMmVmNDQwMzViYzFiZGM0OTQxNDg3NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a22469c0bcc14152bd44a4ea4f59f953",
+      "statement": "GitHub shows the jobs of the shared workflow as claude / review and claude / merge, because the job that calls it is named claude.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/review-and-merge.yml#L15-L24",
+          "version": "repo-lines-v1:sha256:518fb859e38b69795cc8e1c4df3d14e8e0c45a16e1931328f6d9003d7de53e96:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJkZjE5ZDVmYzAyZmM3OTIxZmNkOTBiZjJhZDViNTlhYmJhZjgzYTQ1MDY1MWVjZDEzNDBiOGFhOTEzMjEyZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5NDk4YjMzMzJjMmZhMjA1NjczZDQxZDYwMjU3NGFkMzc1NGU5ZjQ1Y2Q2ZDE1N2U4N2ZjZTQ1NzNmMmExODEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgyOGZmODk2MDZmYWNhNGRjMzNlOTRiZmIwZDA4YTNmYzE2NzI5ZWE0ZTU1YmEzN2UwNWE4NzJlMWRmNTNhNGQifQ"
+        },
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L23-L24",
+          "version": "repo-lines-v1:sha256:a72c5b34521a47041cfd4c2b8d968ab5a6a25d89a1e4c138a9fd0114a1d7abc3:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTlkODAxNTRlZDQyZmM1Yzc3OWIxMzMxNTc4YjU4Yjg5YzgwMWVhY2U3NGYyNGNkNDhlYjRhMjM1Nzk0MGE5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2YzZjFkYzQ2NDM0ZGE4ZGY5NTNkYTRlMmEyOTI3MjlmMjEzY2YwNjI5ZjhjNTJmZjMzM2JjODY3ZjVkOWMzYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmFiZmVlYjMyYjMzNThlZmYwY2VhZjg0YThhY2IzNWRlOGUxNWE4MWQ4OWFjNDQ0N2E3MWM5MzE0MDc5NzdmYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWM0YzljNDY1MjhiZTQyZmIyM2FjZjkwZGMwZDZhMTliZDU5NWM5ZTEwNGJhYjUyMzk4YjM3NTIzM2ZhYzg2NyJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L72-L73",
+          "version": "repo-lines-v1:sha256:786ad7ae296c97abcf8bfb9a10e50296fcada3d33423a645f46e0385dc053df3:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYwMDU5ZmQ3N2JiNTY2YjFhYzQ4YTc2ZTNhZjQyMDY1NmY4OTQ1MTAwZGM0MjRkY2MyMTJkZTAzYzA2MDRiNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzBhYTM2MTU4NDlmMTIxZGI2MzdiZGU0NWY0YTcxYmI3NGIxMGJiNDgwNDI4Yzg0MzU0NGEzMTg4MzcwNDE5NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOThkNWIzOWE0MWU3Y2Y2OTcwM2ZiMTE0ODJlYTcyMjMyZTM3OTFhYzkxOThkZmEzMGNhYTE1Mjc2ZDAwMDMzMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODdhM2RiMThlMGIxNTRmZDc3Njc3ZjhmNTAyYWI2M2MzYjQ1MzE2YzA2MDk5YTFkY2MxMDk1YzVkMjcwNTk4NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dcc8f7a332f94dad944234553a5202b2",
+      "statement": "The timer that has the main branch checked once a day is in a file of its own, daily.yml, which calls checks.yml and test.yml.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/daily.yml#L1-L22",
+          "version": "repo-lines-v1:sha256:e6f53c9598d028568d0c18b5e3615207f4182dd3463dab539d0aa2796c592b74:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1NDY4Y2ZkMTg0NTI3MDAzNTQ1OTZkM2M5OTk0MjNiMThlOTFjOGFlMzNjMTE4MGVkNzc0ZDg5MWZiMzkwNzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyMmNiZWNjMDVlNzU1Yzk3NDg3OTQxNWM5NmQwY2EzYTBjOWU5Mjk5NzQ1MjgxMjFlZDgzMGRiMTk5YTY3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-23T01:55:11.072Z"
+  }
+}

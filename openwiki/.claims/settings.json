@@ -1,77 +1,7 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:cef1bce5b2249c1459071fe7e230459e696547a3201e7f9e4fd9fa6020ff8e0a",
+  "pageVersion": "sha256:cfca11adb14ebde283b7e1cc1cc750a261a457ee2e8c88ca0e44f503f4c3b13b",
   "claims": [
-    {
-      "id": "claim_0b4eab40f2764bf4936ef71c4d9b220c",
-      "statement": "The merge action merges nothing until a check is named for each of build, types, tests, lint, secrets and security, and none is named by default.",
-      "evidence": [
-        {
-          "resource": "repo://actions/merge/action.yml#L7-L9",
-          "version": "repo-lines-v1:sha256:77ea9d63859bca1d17f4e50c8cb08b11217607ea948588dd1acf6a59d0ac2455:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzIxMmMwMzRkNDM2NDhkMWIwZTNlY2RiMTdmZDVkMmMyM2FiM2RiNGY5NmY0MTQ0MGYyMmRjYWJjYWJiYmQ5MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY2YTMzZDc5Yjk2NmUzNzNlYWNiZDE2Yjc1NGMwYzJiMzJlYmE1ZmRkNWJhMzhmOWY2NzkyODg3NGY2ZjViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWIxMTBjZjA0MzE0YTBmNWViZTE0NWNlNjk5NTNhZWMxMzQ4ZGNhYzEwYmQ3NTQ3YzVlN2UyN2EyNjgzNjlhNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2RjNjcyMWNhNDcyN2IzMmVhMTMxNmNmMjMwMzk0OTFmY2UwYmE0OWU1MzE2NTRlMWI0YmMxYzBmNjMxYWI4MCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_2fdd98c320f445988387cb9e276b9ebf",
-      "statement": "The merge action squashes unless another method is set.",
-      "evidence": [
-        {
-          "resource": "repo://actions/merge/action.yml#L4-L6",
-          "version": "repo-lines-v1:sha256:ab110cf04314a0f5ebe145ce69953aec1348dcac10bd7547c5e7e27a268369a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGMxM2E4ZjRkN2NlNTJkMTU4MzRjYzIzMDY3NDFhYTljN2NlMTE0NWE4NTBmZTU3YjNhOTBhN2M1YTczYzZjYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU5Yzc3M2Y0ODVlZDM5ODE2MWNiY2RmMTUxMDAwNzRmM2FmMTNiOTU2OGZkY2UwNGEwNmY2Yjc2OGU3NzBmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY0OGRkZGQwMmQ0OTU5MjIxZmY2NWQ2ZjIxMTA0ZDdiYzE0MzJjYzQzODFmNjI0ODQ5OTBkZWNlM2MwZjdiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzdlYTlkNjM4NTliY2ExZDE3ZjRlNTBjOGNiMDhiMTEyMTc2MDdlYTk0ODU4OGRkMWFjZjZhNTlkMGFjMjQ1NSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_5fb4bd73274544ed83bfbc0996aca879",
-      "statement": "The merge action leaves a pull request that changes more than 300 lines to a person, unless max-lines says otherwise.",
-      "evidence": [
-        {
-          "resource": "repo://actions/merge/action.yml#L10-L12",
-          "version": "repo-lines-v1:sha256:7dc6721ca4727b32ea1316cf23039491fce0ba49e531654e1b4bc1c0f631ab80:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE0N2EyMzYzZDA2YTUzYmI1Zjk2ZDY4MWFmOWU3NWJjMDY2NjhlZDg2MDg2OGUwOWFjNThmMWFkMjIwOTM3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmUxNDAzOTY5MTdkMzExOGFjNjU2ZTY2N2FlMGYwNjgyMTQzYzI4YzUzNGUyZjcwMmRiNzA4ZmViYjZlMjQ5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzdlYTlkNjM4NTliY2ExZDE3ZjRlNTBjOGNiMDhiMTEyMTc2MDdlYTk0ODU4OGRkMWFjZjZhNTlkMGFjMjQ1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTE1NDRiNjMxOWE4YWM5ZmNlNTY4YWQ3Yzg3NTQwOTFhNTc5NTkxMGU5OTRiMzlmMzFjOTVkYTBkMjQ0MGE4OCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_568d956c87a54e908051f27abed381ac",
-      "statement": "The merge action leaves a pull request with the label hold alone, unless hold-label names another label.",
-      "evidence": [
-        {
-          "resource": "repo://actions/merge/action.yml#L16-L18",
-          "version": "repo-lines-v1:sha256:a85bafd6ca80c0fcd1608f0e7292e137cc96053da8f5c6cdac15bb2bd9f27f2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGE0ZWVlNWI3N2FlMDNkNWIyNmY4ODdjMTQ4ODhhMDhiZGY5ZjFmZTU1ZmZkNmM1MTcwNzY4MmIyZGE4NDU0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYzNjY2MTBjOTA2M2FjY2FjNGExMWE4MWYzNDhkMTg0OGIyNmQyMzBjNmE1NGYzZjI3MmU5MjU0NWVjOTE2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTE1NDRiNjMxOWE4YWM5ZmNlNTY4YWQ3Yzg3NTQwOTFhNTc5NTkxMGU5OTRiMzlmMzFjOTVkYTBkMjQ0MGE4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJlNWEwZTRlNjcyMjI0YWY3M2M1Y2RlMDlkNzYwZWE1OTVjODI3ZWJmOWFlYThiZmE3N2I3YTk1ZTI1ZjBiZSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_5730fcff00344bc5a99377054ca22388",
-      "statement": "The merge action waits up to 1200 seconds for the other checks unless patience says otherwise.",
-      "evidence": [
-        {
-          "resource": "repo://actions/merge/action.yml#L19-L21",
-          "version": "repo-lines-v1:sha256:d2e5a0e4e672224af73c5cde09d760ea595c827ebf9aea8bfa77b7a95e25f0be:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlMGY4ZmEyOTVkY2E5Mzc3ZjA0YTEwMjdlMjY4ZTdjNjRlNTM2OGNjOGEwNjE2NmNhYjU5ZGZkMTFjYmQ0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjA4ZGE5MWUzMjg2M2Y4MzEwYjU3YWI4ODk4ZjJiYzRhYmY4YTE4ODU1NzM0N2FkOTdkZWQzMjNjNzdiZWVjOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTg1YmFmZDZjYTgwYzBmY2QxNjA4ZjBlNzI5MmUxMzdjYzk2MDUzZGE4ZjVjNmNkYWMxNWJiMmJkOWYyN2YyZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTljYzZiYmE3MGQ3YmU1YjgxNzdmM2IyYzA5MzY0ZDJkNDdiYTlkMDlhODJkM2M1Yjc0NTRhZjY3MjEzMTc2ZSJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_4b0c143ee8a84dae9f47a5d324ef0f32",
-      "statement": "The verdict of the review is none when no key was given, and then nothing was reviewed.",
-      "evidence": [
-        {
-          "resource": "repo://actions/review/action.yml#L19-L22",
-          "version": "repo-lines-v1:sha256:d4d5335f0bd55bdd95f3c26c2ef9d1cde1ffcab378f57c3060e912bc90dbfe96:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGZmYzkyZThkMThmNmIxMjJhNzJhZjQ5MjRmYmQ3YzVmMmI2YWJmNGRjYmRmNDVkNjI4M2FlNmYxYmVlM2JiNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMwNTZlZTJiYjA0MzkzOWM5YmIxOTYxNTk0NzNmOTFmYjUyMGIwZWExODg3ZTU3ZmI4ODhjMWE5MzMzOTNmMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU3ZDg4ODY2MjAxY2YwYjA0ODk0Y2M1MmE1NGQzZGM3ZjVmODNlMDc3OTlmYzFiYzliODdkNTliNzYyOTE0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjM1YzE0OTgxNzViYWM3NWM1OGUzZGUyMWUxZmZiMzMyODY5ZTA3ODEyNzk0ZmRmODRmMzNjZTQ4YzgwOTRkNCJ9"
-        }
-      ]
-    },
-    {
-      "id": "claim_835af4e4832847c3bd66e4af7f252170",
-      "statement": "The key for the Claude API is used only when there is no token for a Claude subscription.",
-      "evidence": [
-        {
-          "resource": "repo://actions/review/action.yml#L4-L9",
-          "version": "repo-lines-v1:sha256:99eb7f93c41af4c067e74b1edd6a68b8b47f896d0066caced4065c616ffa565b:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg2YTQ4NDA2NmEwMzVmNDFkMmE4NzUwYzkzNmU3ZmJkNjFlOWQxZWViOTcwYTg2ZGUxMjJiNjdmZDRlMmM1NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY2YTMzZDc5Yjk2NmUzNzNlYWNiZDE2Yjc1NGMwYzJiMzJlYmE1ZmRkNWJhMzhmOWY2NzkyODg3NGY2ZjViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE3NTUyMjU5ODc4MDAxYjU4ZjBkMGQ1NjE2ZDliNDZhNzIxMDA0YzM5ZWU4ZTJkZGU4ZjFmMzYyMTQ3NjM0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJhNzkyODg0YmJiYjBhODc0MDgzOWRjNTg3NjA4MGQ1MWFmMmI1M2VjZDEzM2VhODBmYzY0OGExNmUyZWFkNiJ9"
-        }
-      ]
-    },
     {
       "id": "claim_a6348dd52b1741cd9654d5058ee3f31c",
       "statement": "The settings file of the branch clean-up is .github/branch-cleanup.toml unless config names another, and it changes only what it names of the settings given as text.",
@@ -101,10 +31,80 @@
           "version": "repo-lines-v1:sha256:f2be03885cd0d59a14354024c3a3a5ab10a0ad899634e5c409049c84143746d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNiNTUwYmY5MWVlNDMyNmVhZGMyNzQ1Nzg0ODFjNDgyZDc2ODEwMDY2OGQzM2MxYjI1MWZjODJjMmRlOTMzZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDdlODJkZTcyZDZmMDVjY2JiY2E2Yzc0MzUzMDcyYWUwODhlZDkwZGM5OGUxMmZhMjZmZWU0NWJlNjhjYmQwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDNlYjIzZDZjOGVmZmE5MWM0Njc0ZjkyOWQxYWM1Y2JiYmQwZGY5N2IwMWI4NjRlNTI4Yjc5Y2ZmM2QxYzIxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDczOTdlYmFjMzc3OTUzMjVmM2VjMmMyZmJlOGUxMGEyZWM4ZTY2MTMyZWU4NmVjNjY5MzMxZjE4ZjU5N2YyZCJ9"
         }
       ]
+    },
+    {
+      "id": "claim_9892f03297ad4a07bd911397259c802a",
+      "statement": "A repository that calls the shared checks can set only install, which is empty unless it is given.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-checks.yml#L5-L11",
+          "version": "repo-lines-v1:sha256:f7ea3e5ad6e6a366d0fcc996e93a326035ef562d765d66b1c7e5503c835732f4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFiZDVhZjI4ZDcxZTI0YzQ5YzI5NTQ0YWVmNTQyOTM4MDEwYjA3YjVlMDM2MjQ5MzlhODk1MmY4ODIyMmQ5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODgwNjIxMzNjNzdhYmViMWUyNWQzM2E2NTNlMWUyZWEwZjEyODhlMTZhN2Y1YTlmYjBjMjY5ZDA4NzM2NDAwNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDQyN2Y1MjQxYjVkYmYzZGM4Y2VmNmQ5MzAwNTU1NTI3ZDQ5YjIyNGE2ZjRmN2Q3ZTMzNTE2NmU0MGU4YWQyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7c9f4e11101c46498006616a9550ae8e",
+      "statement": "The shared workflow for the review and the merge takes the secret ANTHROPIC_API_KEY, which is not required, and no settings.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L5-L10",
+          "version": "repo-lines-v1:sha256:c29100da9495557f83d70cd7869a9339c02b33362df7845f3535582eb80f73a1:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODQxNmFjNjUyZmUwNmY1NzM0YjQ5YjkxMTY5NjM2MWJiNjFmMGM4Mjc3ODlhNDc2YWE3MDUyYzRiM2UzYWYwNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzQyMGQ0MjdjM2E2MmMxMTk3YjUxZjZmMjk3NjAyNDQ1NjU3OTNlOTMwZTAwMzczZjI4NTNkMWI0YTg1M2ZiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDQyN2Y1MjQxYjVkYmYzZGM4Y2VmNmQ5MzAwNTU1NTI3ZDQ5YjIyNGE2ZjRmN2Q3ZTMzNTE2NmU0MGU4YWQyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f9a0fa8b1ace4e0f82d88414d6ac37a5",
+      "statement": "The shared workflow merges by rebase, keeps no file for a person, and leaves max-lines, hold-label, reverts, revert-days and patience at the defaults of the common action.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L84-L89",
+          "version": "repo-lines-v1:sha256:d22880f6fb7596ba1ee9b053948cbe822277f37b6074e3fc8fe68e1330c6a957:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzg5OTkxMTAzZjZiYTg4OGUzZGU3NjUxYzVhMzA1Yzc3ZTU1NDc2NzczYWJhODM5NTkxZWNjNWJkMGYyYWIxZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDgyNDdiZDYxMTA0MzczYjY5YTJiMTA4Mzk0ZWQ0YjhiMDQ5OTQ4NWMzZGFhNjdmM2YxMWY0ZjE0MjQ0YjJhMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzBhMWUyYmUxMjdiZTRkNmE3NTdiZjFkNDM2NDUwNTliZWQ4N2Q3OTVkZWI4NmIyZTYwMGZiNzdhZjRhMzQyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_92acc81b8c2e4cd183506ad1f54a3a84",
+      "statement": "The review trusts the common repository and this one.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L68-L70",
+          "version": "repo-lines-v1:sha256:c01d4e688ede4ab0024dd0bed1f0d89cb4726a1de513dc51591a4f962c74885e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODk0YTA5MjQxNzk4YjEzNGZkOTY5YmExNDAzNThkNDVhMTZjYjlmZWQ2NWQ0NDIzZjgzMWQ1N2ZmNzlhM2Q3YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWM4NzNjMmZmNDZiYjk2ZTMwNjZmZDU2M2FkYTMzNDRiYzhmNDE3NDllMDRkYzBkYzYwY2MzOGNjNGViY2YwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDM3MjhhYjMyNzM1NTk2ZjM3YTU5ZGY1ODYxMzliNDZlZGQ1NTM5NDJmNGM5Y2RjOGM5ODVhOGRlM2NiZGJlNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWVkYzQ1N2M3ZTE4NTIyMGQzOGEyYWNlMDJkYTVmZDhlMGIxYTdkMzBhMGRlOGQ4ZGE1NDcyODJlNDFkMzdiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_94673f8bd8234d6ab068f21dd70d260e",
+      "statement": "A test keeps method, checks, trusted, light, generated and the files for a person the same in .github/land.toml and in the shared workflow.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L64-L70",
+          "version": "repo-lines-v1:sha256:52a6dae68437fc7504dea6ccbae6db0d1194ad4025d77c827e4e28c62132d4d4:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE1YzlhNTFiYjU3NjBkN2NmMjBkNDUyNGI4OGVlMjhiM2MwM2MzYzUwMWMzNzA0ZTk5MDE1MDU2NzExMjc0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMThjMTY2NDUxNzIxMzBiODYyNzhlMGUwNTk4MmIwM2E4ZTk2YWZhYjJjOTdlMTJiZDJmYTM5ZDIwMTUyNjhkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzU0MDU3MDNiYThiZDQ1ZjA3MjhhZWFmZjVjNWVkZDA0ZWExMzQwMTY2Y2NjNDQzYzE0ODRkOTBhMTBiOTU2MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGE2MGFkNjYwNzI3M2I5MjJhOTQxMzYxZjI0OThiYWZlOWVlYTdmZDdlMmZjODMzMjdiODVlYjVhOTllZjk5OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a66f985530a64287b9dc4bc07f58fd22",
+      "statement": "The review thinks harder about a change to what runs checks, pins packages or tells agents how to work, and a smaller model reviews a change to only the files under light.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L58-L66",
+          "version": "repo-lines-v1:sha256:532e679ac744b3aa2ddbf27b327d35013c1cdd469f8ba6c66b01f8c2fa568c2a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODhkZjU0ZTRjYTkwMThhODRhZWQwYmRhNmE2NWZiOTgzYjE0ZDA3Mzk2YjM5NGVjMGRhMDgwNWQ1OTg1ZTBiZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGVlOWEyNzA2OTIzMWMyN2IxNDllMDRhYmI2MTBjZDM1YWUwMWYyNTEyMDQzNzY5YmNiOTA2MzMxNWQ1Y2YwNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjhmNDc0NThjNzQwOTYwMzdmYzQ0Nzc1YzRiZDU3ODg3YmRlOWE2MTY4OGNmMTFlYzI3ZmNlNzI0ODMzOTBmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWNlNzM2YzY4N2Y3Mzk5ZGE0MWRkMjIyYWE3M2ExNWQ5NmU2MjkzNzFmMzE1NzZhOGRlM2ViZjRhNmJiODIxNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0ce80538991d4311899f8b9e8f8d052b",
+      "statement": "The shared workflow gives the review no max-tokens, so the default of the common action holds.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L54-L70",
+          "version": "repo-lines-v1:sha256:a2b97ccb77e73e2d1513eae1e4aa9dce943bd4470223611f7c35485cfce2ee2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3ODBiMzY3ZDA0NWEyOGY5YTA2MDA1Njc1ZmNiMGM2ODI3MmIzY2EyZjI2MzQ2MjM3ZTA2MGUxODk2ODdlNjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjODczYzJmZjQ2YmI5NmUzMDY2ZmQ1NjNhZGEzMzQ0YmM4ZjQxNzQ5ZTA0ZGMwZGM2MGNjMzhjYzRlYmNmMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdiYmQ3MGI3MDEzYzUzMzg1NTJkOWE2ZmQ0OGUyYzgwY2MwZDQ5M2NkNDhiYjliNzYyZTRhMDQwNjM4ZTc4ZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlZGM0NTdjN2UxODUyMjBkMzhhMmFjZTAyZGE1ZmQ4ZTBiMWE3ZDMwYTBkZThkOGRhNTQ3MjgyZTQxZDM3YmEifQ"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:36:11.390Z"
+    "at": "2026-12-23T01:48:37.430Z"
   }
 }

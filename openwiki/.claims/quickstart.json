@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:c4083c2b68facecb02d94c578597dd648cae65ebfefce26d6bcdb7ec5127d979",
+  "pageVersion": "sha256:931e2e370ce51e7871a56cf7e2cbd4e5d2765645b4d359cf5f79fdc9bfdf17df",
   "claims": [
     {
       "id": "claim_605be28d19454f4f8f1f2fa045058ccf",
@@ -8,7 +8,7 @@
       "evidence": [
         {
           "resource": "repo://actions/branch-cleanup/action.yml#L3-L24",
-          "version": "repo-lines-v1:sha256:eb14a65cdca1b2c30b8aa94a1409f4f452167731b91b1c0da0d7f933bab6061d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkZWE1YTE3ZTE4ZGQ2ZDBjMzRiNGUzYTVjOTcxYTliN2FlYjYzM2Q2MWE1NTZiZTU0NDU2N2E0ZDkxMmFiOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNWJhMWJhYmZmZDJmNWQ4MDA5YTlmMzI1MjQwYWEzY2FmN2NjNjljYTllZTIxOWM0Y2ViZWVmMWZiYjQxZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxOTMyOTkwOTM1MGQ4NTdjZDRjYzIwMjNlNDliMmIyY2NmMjUwNDg3ZmMwM2YxMmMwNGE5YjliN2VhMjFhNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "version": "repo-lines-v1:sha256:2fb002856e1fa061112172344b88803efe6527d54871901a00bfa48e61a198ab:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkZWE1YTE3ZTE4ZGQ2ZDBjMzRiNGUzYTVjOTcxYTliN2FlYjYzM2Q2MWE1NTZiZTU0NDU2N2E0ZDkxMmFiOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExNWJhMWJhYmZmZDJmNWQ4MDA5YTlmMzI1MjQwYWEzY2FmN2NjNjljYTllZTIxOWM0Y2ViZWVmMWZiYjQxZDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxOTMyOTkwOTM1MGQ4NTdjZDRjYzIwMjNlNDliMmIyY2NmMjUwNDg3ZmMwM2YxMmMwNGE5YjliN2VhMjFhNTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
@@ -27,7 +27,7 @@
       "statement": "A test refuses an action whose one step does not call the common action of the same name.",
       "evidence": [
         {
-          "resource": "repo://tests/test_actions.py#L8-L25",
+          "resource": "repo://tests/test_actions.py#L10-L27",
           "version": "repo-lines-v1:sha256:458954b57d7f6c04fbcd73712cf1ce0ecb9e70f5b29c21b3897edf83f3fe6d3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjZTcxODk1MDYyMDc1M2YwNzhkMDcxNzg2MTYzZjg1OTk1NWJlMDIzMjNjMzI0MTFkMDY1NmM5OTMyNjk3MmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjYTA3MDhiZmVlMDcwMDkxMTBlMjE5NGMyM2Q2MjA1ZjI3ZTQ0ZjY5NTE0MDI0ZWRiNDJlYmJkOWUxNzE0NzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY5NzdhOGQ5MTU3OWZmYjY3NjVjMzdlNWViYTViMDQ2MzZmYjg4MTBjNWMxZGRkN2Y1NWFhMGE0NGRjODZhNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlYzk0NzA2MjhjOTdlOTdlMGRjNWI1NjFkZDRhNzcxZDY5MmY0N2RjYTMwOGYyMzVhNDA5Y2UzZWFkYmVkOGQifQ"
         }
       ]
@@ -37,14 +37,34 @@
       "statement": "The test workflow checks that the actions and the submodule name one commit.",
       "evidence": [
         {
-          "resource": "repo://.github/workflows/test.yml#L23-L24",
-          "version": "repo-lines-v1:sha256:002616df04d6cfb60bd2c06fece76fff9c9c7f7df3757dd0a18ed97074f17429:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjkyMTcxNzQ4YzJlYzIxNzhhZTNjYWFmNjQxNjI5Njk1NDE0N2M0Y2NkYTExMGU3NzQ4OTIwYmUzNTk0ZDI0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjMwOThlNmQyM2FlMjM0Y2RkMTFkMzIwOGFjNGU4OGQ5YWE0MDNiMzZjYWJiNzA3YWUyODczZmY1ZmFlMzRiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDllZTA4MmE0N2VlNzE4NGRiMjdjMzk1OWU3ODIyNjU4MTk4ZDZjNDc3YTZkMzAyMWRmODRjN2I5OWYxYjdhYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTU0NTBmNjZhZjZiOTJkZDc3NmViNGIyNTE1OWE4MjRjMWI3YjhkNGMwNmFlODU1YjczY2E0MTk0Y2Q1ZWM3NyJ9"
+          "resource": "repo://.github/workflows/test.yml#L12-L22",
+          "version": "repo-lines-v1:sha256:36262cab748775351697f7793d509581d1a9c6707ec0f9a8c7428efa429c3661:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwY2U5NzIwMWY1MmIwODJmYzZlYmRlN2ZkMjdlYTA4NWRjMDRlN2IxNTM5ODA0MWQxZDkyM2UyNzExOGMyMDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmMWQ3MGQ3MmJhZDIzMWQ0M2M1NzVhY2VmNjk0NjU4MGU0MzljODc5Nzk0ZWQyZWExZjRhNDAzNDAyNDUxNzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmZmIzNjk3MjMzODg1ZjkxY2VlOGEyNzMyODE2ZjI4NjBhYTYwMWM4NTczNWZmNGUyOWJjNjAxMDkyYTlmYWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_07d9565e07c74252bbdad815b2be23b0",
+      "statement": "The shared workflow for the checks calls the common action check at a fixed commit.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-checks.yml#L15-L38",
+          "version": "repo-lines-v1:sha256:93cb03484ead932b5c0aa8f7f4b3d3d29abffd9231b3a587c5f935e5370d227b:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5ZDgwMTU0ZWQ0MmZjNWM3NzliMTMzMTU3OGI1OGI4OWM4MDFlYWNlNzRmMjRjZDQ4ZWI0YTIzNTc5NDBhOTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlYTViNTY5YmZlNDFiZGEyZDIyOGI0ZWNmMWQwMDdmZGU0NGFiZWJkMDdjMmJlNzc0NTJmMTY2NGQzMzY2M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0MjdmNTI0MWI1ZGJmM2RjOGNlZjZkOTMwMDU1NTUyN2Q0OWIyMjRhNmY0ZjdkN2UzMzUxNjZlNDBlOGFkMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0a2de910467f45939b488a609ac6200a",
+      "statement": "The shared workflow for the review and the merge calls the common actions merge and review at a fixed commit and chooses their settings.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/shared-review-and-merge.yml#L44-L89",
+          "version": "repo-lines-v1:sha256:5529228e7ffaf50db9c36f6349fbabbdf47ad62fdd5af9d70cf77d961d9b6094:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4OTk5MTEwM2Y2YmE4ODhlM2RlNzY1MWM1YTMwNWM3N2U1NTQ3Njc3M2FiYTgzOTU5MWVjYzViZDBmMmFiMWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4MjQ3YmQ2MTEwNDM3M2I2OWEyYjEwODM5NGVkNGI4YjA0OTk0ODVjM2RhYTY3ZjNmMTFmNGYxNDI0NGIyYTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjNmJiYWViODBmYWNkMWYwYjFkYjBkYTA4MTRjNzc1ODZkMDA5OWM3NmM3ZjQ3YmVkN2NmOGYzNzQwMDkxMDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:36:11.390Z"
+    "at": "2026-12-22T19:00:53.081Z"
   }
 }

@@ -1,14 +1,22 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:3ecf23e735ed5a9f2a3e8cf8135f57c7741b4cd2ceb2301f669f208d01b6b929",
+  "pageVersion": "sha256:a66a068a6ed6cf2d6831f9420b0ac95ac8416df698341d24af11dcb727a18ae0",
   "claims": [
     {
       "id": "claim_a1195ae363d04c389135e14f40bb6151",
-      "statement": "The test workflow runs on every pull request and on every push to the main branch.",
+      "statement": "The workflows checks and test start on every pull request and on a push to the main branch, and the workflow daily starts both once a day.",
       "evidence": [
         {
-          "resource": "repo://.github/workflows/test.yml#L3-L6",
-          "version": "repo-lines-v1:sha256:fbfecf2304feab27170e285408645582d4b51b96a2a8bd73072a96c8628ec8a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBhODYxMTcyZTY0ZGVmN2E1NTAxN2ZlZDc5YzgyMTY4YzA2ZTc5ZGM2ZWE0YjQ4NWIwZmQ3ZjU3MDFjZDE1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDNkNjhiNjU2NmQ0OTE1MTA5ZmE5YjVmNjdhMzc3ZmM5OTVhZjdkMjYxNmMxMGYzMTZhMjI4ZWY1ZjQ0OTVkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UyNzQyMjRlOTgyODgxZDk4MWI4YWRkZmRkYzk4ODBiMmYxZDA3ODAzMTVkNzBkNWQ1MTkxYzc1Zjk1YTViMiJ9"
+          "resource": "repo://.github/workflows/checks.yml#L3-L7",
+          "version": "repo-lines-v1:sha256:588bea2abf97c186c2a3b78287424963de853e9357d7a130427af2ed6a56a009:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjljZTQ2MjhiOWZmODA0NzQwOWYxYTZmNDNhYjhmNzhiOGRjYWRlYmU4MDBiODc4ZjQ1YWU2YWEzMDg3MWU4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNjYzcxYjQzZWZkN2RlOGE0Y2I5ODM1OTdlZjYzOGE5OTg0YzYyYjg0ZTdhNDJjM2U2YzBkMTlkNTM5YzQ0ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2UyNzQyMjRlOTgyODgxZDk4MWI4YWRkZmRkYzk4ODBiMmYxZDA3ODAzMTVkNzBkNWQ1MTkxYzc1Zjk1YTViMiJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/daily.yml#L5-L22",
+          "version": "repo-lines-v1:sha256:8cf7ea0d4752a0cb491541696fa9f04994f731aca4440e099b90a2093e9754fc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NmRjNDgxNDlmNWE4M2QxZWQ2ZGJiMzliYmM3ZTJiOTAyYWEzZDM0ZDZiZDVhZTRiMjkxYjY4ZGYwY2E3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEyMmNiZWNjMDVlNzU1Yzk3NDg3OTQxNWM5NmQwY2EzYTBjOWU5Mjk5NzQ1MjgxMjFlZDgzMGRiMTk5YTY3OWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzMjdiOTk5ODJjNDQ0Y2I2YzA1N2NiYjE4N2MyMzM0MzI1Y2RhODBkNTJiYTQ2MDhjZDFiZTIwNGJkYzE4YzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://.github/workflows/test.yml#L4-L7",
+          "version": "repo-lines-v1:sha256:fbfecf2304feab27170e285408645582d4b51b96a2a8bd73072a96c8628ec8a4:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBhODYxMTcyZTY0ZGVmN2E1NTAxN2ZlZDc5YzgyMTY4YzA2ZTc5ZGM2ZWE0YjQ4NWIwZmQ3ZjU3MDFjZDE1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTc4OTMxYjE2YTkyYTAyYWRlZDUxYmZkNGQ2OTExOTk4ZDk2ZjBjYzc3YTQ4OTNlYjE0ZDNjZjdkYjg4ZWNmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTI3ZjcyYWQyYzZhNWE4NzJmNzUzYWRkNWRiNmZlMTI4MDkxY2RjYmJjZjU2YjA0MzA1NTVjNTc5OTZjNmY3NSJ9"
         }
       ]
     },
@@ -17,7 +25,7 @@
       "statement": "The test fails if the README does not hold the name of each action in backticks, in the form actions/<name>.",
       "evidence": [
         {
-          "resource": "repo://tests/test_actions.py#L9-L18",
+          "resource": "repo://tests/test_actions.py#L11-L20",
           "version": "repo-lines-v1:sha256:9e53d386825190241502e6e46db2ed4c56c52660287b89ba79a2f578d76cbf43:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZWQ5ZjIxMjE0ZGZiYTFjY2M1ODA4MDgyNzc4MmU1ODVlMWNhMDRmMDcwMjQ4YjU2ZDQ4NTQwOWU1ZDJlNmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAzYTE1YTYzM2Y1NmI5YjgyYTYyZWNkOTcyNDk4ZjYwNmVhZjcyOTdjMjc0ZjYxODhiMDhiODkxYzdjN2I0YjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVlYjgxNDllMjcwYzFiNDJhYTJjOTE0MmIxYjFiOGU5YWZlYmI4MzgzODRkMmY0ZDhhNmZhYjFmMzVmYjkxZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwNTkyY2YyNGZiZTIyNDhjMTU3YjFhYWVhMDBiZTllOWM5NDYzMjc5M2VhNTVlZGQzMGJjNjhmMGIzNTc0YWMifQ"
         }
       ]
@@ -27,8 +35,8 @@
       "statement": "The test of an action compares the common action's name, the inputs with their descriptions and defaults, the values handed on and the outputs.",
       "evidence": [
         {
-          "resource": "repo://tests/test_actions.py#L21-L29",
-          "version": "repo-lines-v1:sha256:866c39f66db6ba4f5d5e4cf2c30c5c90e3f6dd87c0c017d3ad456148a8e39c86:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMxNGQwMzEzNzlkODg1YjRjYjI4OWNmMTA0NWQzMDRkOWFhMTczODRiNDZhOGZhYjVkY2M0ZTJkMjI1NGU0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "resource": "repo://tests/test_actions.py#L23-L31",
+          "version": "repo-lines-v1:sha256:866c39f66db6ba4f5d5e4cf2c30c5c90e3f6dd87c0c017d3ad456148a8e39c86:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMxNGQwMzEzNzlkODg1YjRjYjI4OWNmMTA0NWQzMDRkOWFhMTczODRiNDZhOGZhYjVkY2M0ZTJkMjI1NGU0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTgyOGJjYWM4OWU4NzhlOTY4YjFkZGQ5NDZkYmM3MDU5MzhlMzg3ODJjNGM1MTI3NTY5MTdjZWNmMjgxYzBjNCJ9"
         }
       ]
     },
@@ -37,7 +45,7 @@
       "statement": "An action with more than one step fails the test.",
       "evidence": [
         {
-          "resource": "repo://tests/test_actions.py#L21-L24",
+          "resource": "repo://tests/test_actions.py#L23-L26",
           "version": "repo-lines-v1:sha256:de3d77ab29a4c1f28ab06641b8ed474a947aa05ac7692410c665fd2bc7a44324:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYyYTUyZGE4OGY2YjllMTRjZDAyMjNkNmFmY2JhZjY0YTlhZGM0NmFkNDQwZTJiZTJlOGJjNTQ0MzM3MWE1ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkzMGE1OTI4ODk2NzgxZDIwNzgyOWRmYTZmZjc3YmEwMjFmMTc1N2IxZmM2ZDY4N2YyN2ZhZmRhMzdmZDhhMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjgyYTQyNWY5Y2IwZjg1YzE2OGEwMzZkOGJkZGUzNWY1YmI2YTcwMTQ4MDk3ZWNkNzI5YjcwMDE0YzE4NDBmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTRmZmM3MzEyOGExNTNhYzgyNmRjMWQzYTBiZWE4MzkxZDhkMjJiNTExYThhMDM1OWI4NGI4YzBlNzA3MjYzMSJ9"
         }
       ]
@@ -47,14 +55,44 @@
       "statement": "The job try runs the branch clean-up from the checked-out change with dry-run, and with a token that may only read.",
       "evidence": [
         {
-          "resource": "repo://.github/workflows/test.yml#L27-L41",
-          "version": "repo-lines-v1:sha256:3bb12845052250dcc972e3e49abc752465112bbf8f22d602da2c9d85b9a0f640:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MGRhMTVhNGZlNGQzZjdhZDA4ZmU5N2Q0MzY1MjQ3MDRiMzliYTJjZGQ2YzMyZDEyZWVhNzQ3ZTZiMjJkYjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NGY3MjdkZDA1MjlmNmI1MDBiNjYyZDc4MTAxOGIwYmM1ZWQ1NWRiYjQxNzFlOTY5YTg3MTE2Njg4YzNhZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkZGFkM2ZkN2ViNDQ0ZDQzZTEyNTZjYjM0ZjBlNzhkMzJkODY5MzNhYTEwNTczMWIyNjNiNDMzNDUxODg4MjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://.github/workflows/test.yml#L25-L40",
+          "version": "repo-lines-v1:sha256:e5e426f7e9dae2f65ee10e89d0ddb0ffcc1f987c0efd8eb06cefa9a7752cfefb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MGRhMTVhNGZlNGQzZjdhZDA4ZmU5N2Q0MzY1MjQ3MDRiMzliYTJjZGQ2YzMyZDEyZWVhNzQ3ZTZiMjJkYjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0NGY3MjdkZDA1MjlmNmI1MDBiNjYyZDc4MTAxOGIwYmM1ZWQ1NWRiYjQxNzFlOTY5YTg3MTE2Njg4YzNhZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzZjk5OTgxYjdkODE3OTgxMTQwMjBhNjNjNzM4YWY2MjQ2YTFhMDRmZTBlOTI0YWQ3NTdhMWRjMzdmOTYwNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6de4262d4f1d4fdd8249fd2c4bd2f1d0",
+      "statement": "A workflow may start only on pull_request, push, schedule, workflow_call and workflow_dispatch, or a test fails.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L44-L49",
+          "version": "repo-lines-v1:sha256:898d2065bf08285987a114d35ab3d9c37e8623a5a89256f18db05f83cf697435:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWQ1MTYyNzM1YjkwNjhhOTc5ZTBjOGZmNTc0NjJmMGJmNjQ3ZDg5MThmYTY0NmNjYzMwZWM0NjFjM2I3MWFmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTlmMjUwNGQ5YTU3ZmU2OWFlZjY2NTY4NmMwYTYwNTkzNjFiM2E2MTlhN2YwMmM5MTA3Y2UwYWExMDViOGFmOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2U5MmM0YWFiOTgwY2U5MGU2NGE0OGZlNjQ3YWEyY2RlNjlhNmNlNDhhOGVlZjcwMTViNTNhZGJlMDU3NzEzMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDg1MGE0NWJmNTUxNTNiMDM1ODM2ZDllZDEwNDJhM2Q5YTJkZTA2Y2Q1MjM4MGUxNWI4MDdhYmJlMDA5ODVjZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee5528a8d12442b1b21753044a4f39a4",
+      "statement": "A job that may write or uses a secret fails a test unless it, or the job that it needs an approval from, leaves out pull requests from forks.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L52-L61",
+          "version": "repo-lines-v1:sha256:a3b6dd49fee89d04e42b0fae418ffa42b2e3610439f1c4403228e4e234936a69:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjYWU4MjVlY2EwNDFiYmFkMTU2ZWJlMjFhODdhMTkwYjE5ZmIzZmU3YzQzN2NlMmZkODMwZmE2NGExNjg1NDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg5YzBhZTA2MWNhMDJiMDA4OTI5ZmQ2MDA1MjU1ZmJmODA3ODQ3ZmFlOWE5NmJlYzIyZjAxMTdiNzU4ZWZmNzEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxYjE5NGI3NmE1NDUzNjQ1ZjQ4MjM1MWFiYjAzNWIwYTY4MTQyZDc5N2JkNjUwMzBhNTFjZDY4NDkyMWY0MGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1OTI0NzkwMzQ0NDQyOWJhMzJhOTIzNzM2NGQzMzZiY2U0NDE3NmRjMzNkZGEyZTNiZWY3ZWM4MGU4ZWZhZTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0bc7ea98a41c471ab13e1ac701d6c278",
+      "statement": "A test compares the names under CHECKS with the job that calls the checks and with the kinds that the shared checks run, without docs.",
+      "evidence": [
+        {
+          "resource": "repo://tests/test_actions.py#L73-L78",
+          "version": "repo-lines-v1:sha256:24e17aa7137a388435df5d499f6f26965bf8dae5019dc5a7f40a4374ba294ef2:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTFiYzA1M2NjYzFlODg5NDQzNjM2N2U2MzZmYTM1NDU2MDBlYjgxZjA0ZGM1MDJiNDdiNWUyNmI0ZmY0ZTRkMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTNmYjUwNjNlOTBlMGI2MWZjZTQxOWJmM2Q2ZTZkMjIyN2ZhMjM0YTY0N2JkNzNhN2U1NmM3ZmU4MDExMzc0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjczZTU3MWEwMWNkYjA3ZTg5YTlkOTY2OWZmY2I4MTYwNmIzNmY5YWI2YTBjYmE1YWUzOWVhNjZkNjlmZDUwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T13:36:11.390Z"
+    "at": "2026-12-23T01:55:11.072Z"
   }
 }

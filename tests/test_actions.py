@@ -65,7 +65,8 @@ def test_a_session_merges_by_the_same_rules_as_the_workflow():
     jobs = WORKFLOWS['shared-review-and-merge.yml']['jobs']
     review, merge = jobs['review']['steps'][-1]['with'], jobs['merge']['steps'][-1]['with']
     land = tomllib.loads((ROOT / '.github/land.toml').read_text(encoding='utf-8'))
-    assert (land['method'], land['person'], merge['by-hand']) == (merge['method'], [], 'none')
+    named = [line.split(': ')[1] for line in WORKFLOWS['shared-review-and-merge.yml']['env']['CHECKS'].splitlines()]
+    assert (land['method'], land['person'], merge['by-hand'], land['checks']) == (merge['method'], [], 'none', named)
     assert [land[k] for k in ('light', 'trusted', 'generated')] == [review[k].split() for k in ('light', 'trusted', 'generated')]
 
 

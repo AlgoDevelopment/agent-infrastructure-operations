@@ -1,5 +1,5 @@
 # How a session reviews and merges here (common/tools/land.py), when the workflow could not: without a key or credit, or because
-# GitHub does not let a workflow merge a change to a workflow.  Otherwise the same choices as in
+# GitHub refused the merge.  Otherwise the same choices as in
 # .github/workflows/shared-review-and-merge.yml.
 method = "rebase"
 level = true # it stands on the newest main.  The workflow has no such setting: its checks run on the trial merge with main
@@ -7,3 +7,4 @@ person = []
 trusted = ["Level5Factory/common-agent-infrastructure-operations", "AlgoDevelopment/agent-infrastructure-operations"]
 generated = ["*openwiki/.claims/*"]
 light = ["*openwiki/index.md", "*openwiki/*/*.md", "*openwiki/manifest.ai-xf.yaml", "*openwiki/.*.json"]
+checks = ["checks / build", "checks / types", "checks / tests", "checks / lint", "checks / secrets", "checks / security"]

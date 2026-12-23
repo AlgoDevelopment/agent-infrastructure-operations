@@ -1,0 +1,22 @@
+# A merge by a workflow starts no other workflow, so main is checked and tested once a day.  This stands in a file of its own:
+# GitHub disables a workflow with a timer after 60 days without activity, and the checks of a pull request must run all the same.
+name: daily
+
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
+  test:
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    uses: ./.github/workflows/test.yml

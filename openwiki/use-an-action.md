@@ -9,9 +9,11 @@ links:
     to: settings
   - rel: relates-to
     to: new-version
+  - rel: relates-to
+    to: shared-workflows
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T13:36:11.390Z
+    at: 2026-12-23T01:55:11.072Z
 sources:
   - id: openwiki-source-65dec6a1179b563fe4ec5c30
     resource: repo://.github/workflows/branch-cleanup.yml
@@ -19,22 +21,20 @@ sources:
     resource: repo://actions/branch-cleanup/action.yml
   - id: openwiki-source-938a601885d5545373e6223c
     resource: repo://actions/main-guard/action.yml
-  - id: openwiki-source-4a919151846b1135b32aa91a
-    resource: repo://actions/merge/action.yml
   - id: openwiki-source-8cb50fa1b2bbd96c772c8bb3
     resource: repo://actions/release/action.yml
-  - id: openwiki-source-2081d37e23be8fa56413966e
-    resource: repo://actions/review/action.yml
+  - id: openwiki-source-1e05170d3da9cee8a9f9f382
+    resource: repo://common/examples/release.yml
 generated: { by: "coding-agent", at: "2026-12-22T13:36:11.390Z" }
 ---
 
 # Use an action
 
-An action here is one step of a job. The workflow around it is yours: it says when the job runs, what it may do and what is checked out first. This page gives those three for each action.
+An action here is one step of a job. The workflow around it is yours: it says when the job runs, what it may do and what is checked out first. This page gives those three for each action. To have pull requests checked, reviewed and merged, you need no action from here: two whole workflows do it, and [Check, review and merge](shared-workflows.md) describes them.
 
 ## A full example
 
-This workflow deletes branches that are done with. It is what this repository uses for itself, with a daily run and `dry-run` added and the action named from outside:
+This workflow deletes branches that are done with. It is what this repository uses for itself, with `dry-run` added and the action named from outside:
 
 ```yaml
 name: branch clean-up
@@ -63,10 +63,10 @@ jobs:
       issues: read
       pull-requests: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
+          fetch-depth: 0 # zizmor: ignore[artipacked] -- it deletes with the credentials
       - uses: AlgoDevelopment/agent-infrastructure-operations/actions/branch-cleanup@main
         with:
           dry-run: "true"
@@ -74,18 +74,20 @@ jobs:
 
 With `dry-run` the log lists every branch and what would happen to it, and nothing is deleted. When the list is right, take that line out together with the `with:` above it, because GitHub refuses an empty `with:`.
 
+Keep the daily run, because a closed pull request does not start all of the work. A merge by the shared workflow starts no other workflow, and for a pull request from a fork the job is skipped. And a branch whose pull request closed without a merge goes only later, once its last commit is more than 30 days old. In a public repository, GitHub disables this workflow after 60 days without activity, and then a closed pull request does not start it either. Enable it again on the page Actions.
+
 ## What each action needs
 
 | Action | Runs on | Permissions of the job | Checkout before it |
 | --- | --- | --- | --- |
 | `release`, to check | a pull request | `contents: read` | the whole history (`fetch-depth: 0`) |
-| `release`, to release | a push to the main branch | `contents: write` | the whole history |
+| `release`, to release | a push to the main branch, a timer, by hand | `contents: write` | the whole history |
 | `branch-cleanup` | a closed pull request, a timer, by hand | `contents: write`, `issues: read`, `pull-requests: read` | the default branch with the whole history |
 | `main-guard` | a push to the main branch | `contents: read`, `pull-requests: read`, `issues: write` | none |
-| `review` | a pull request that is opened, reopened or marked ready, or gets a new commit | `contents: read`, `issues: read`, `pull-requests: write` | the trial merge that GitHub makes: `fetch-depth: 2`, and no `ref` |
-| `merge` | after `review`, in the same workflow | `contents: write`, `pull-requests: write`, `issues: write`, and `actions`, `checks` and `statuses` to read | none |
 
-`release` decides from the event whether it checks or releases, so the same step stands in both jobs. Three actions need one thing more: `review` a key for Claude, `merge` the names of the six checks, and `release` a settings file. [Settings that decide](settings.md) describes them.
+`release` decides from the event whether it checks or releases, so the same step stands in both jobs. On a pull request it checks. On any other event it releases, and fails if the branch is not the main branch. It needs a settings file, which [Settings that decide](settings.md) describes.
+
+If the shared workflow merges your pull requests, its push to the main branch starts no release, because a merge by a workflow starts no other workflow. So start the job that releases with a timer or by hand as well. Put it in a workflow file of its own, apart from the job that checks a pull request: in a public repository, GitHub disables a workflow with a timer after 60 days without activity, and the check would stop with it. In the example of the common repository both jobs are in one file, and the one that releases has a condition under `if` that allows only a push. Take that condition out of your copy. A release that is made already is not made again.
 
 The common repository has a complete example of each workflow in its folder `examples/`. **Take the example at the commit that is in use here, not the one on its main branch.** You get it in `common/examples/` after `git submodule update --init`, and on GitHub when you open the folder `common` of this repository. The main branch there can be newer than the actions here. An action drops a setting that it does not know, and GitHub only warns about it, so a step can do something else than the example says. In your copy, put the action from here in place of the common one, and compare each setting with the `action.yml` here.
 

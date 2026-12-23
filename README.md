@@ -33,9 +33,9 @@ This repository calls them too: copy [`checks.yml`](.github/workflows/checks.yml
 
 A pull request from a fork gets the checks and nothing else: no key, no review and no merge. A person looks at it.
 
-A merge by the workflow starts no other workflow, because GitHub does not let it. So the branch clean-up, the checks and the tests here also run once a day. In your repository, give a timer too to each workflow that waits for a push to the main branch or for a closed pull request, such as the one that makes releases. `main-guard` needs none: it looks for a push that came without a merged pull request, and it works only on a push.
+A merge by the workflow starts no other workflow, because GitHub does not let it. So the branch clean-up, the checks and the tests here also run once a day. In your repository, give a timer too to each workflow that waits for a push to the main branch or for a closed pull request, such as the one that makes releases. A run by a timer brings no data about a push or a pull request, so its jobs have to work without them. Put the timer for your checks in a file of its own, like [`daily.yml`](.github/workflows/daily.yml) here: GitHub disables a workflow with a timer after 60 days without activity. `main-guard` needs no timer: it looks for a push that came without a merged pull request, and it works only on a push.
 
-If the workflow cannot review, for example because the credit is used up, or cannot merge, because the change is to a workflow, the agent that opened the pull request does it from its session with [`common/tools/land.py`](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/land.md).
+If the workflow cannot review, for example because the credit is used up, or if GitHub refuses its merge, the agent that opened the pull request does it from its session with [`common/tools/land.py`](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/land.md).
 
 [`openwiki/`](openwiki/quickstart.md) explains how to use an action, which settings decide, how a new version reaches its users, and what a failed test means. It is written from the files here with the [common tool](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/documentation.md), so it is not edited by hand.
 

@@ -4,9 +4,8 @@ name: test
 on:
   push:
     branches: [main]
-  schedule: # a merge by a workflow starts no other one, so main is tested once a day
-    - cron: "53 4 * * *"
   pull_request:
+  workflow_call: # from daily.yml
 
 permissions:
   contents: read

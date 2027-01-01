@@ -1,0 +1,3 @@
+[submodule "common-agent-tools"]
+	path = common-agent-tools
+	url = https://github.com/Level5Factory/common-agent-tools.git

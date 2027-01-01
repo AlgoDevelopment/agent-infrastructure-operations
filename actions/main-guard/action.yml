@@ -1,0 +1,20 @@
+name: Main guard
+description: The main guard action of common-agent-tools, at the commit that the submodule common-agent-tools is at.
+inputs:
+  note:
+    description: Text to add to the issue, such as a link to your rules.
+    default: ""
+  patience:
+    description: How many seconds to give GitHub to connect a commit to its pull request.
+    default: "60"
+  token:
+    description: A token that may read pull requests and open issues.
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - uses: Level5Factory/common-agent-tools/actions/main-guard@514a4fe618723c6340bce5af138633df04616eb6
+      with:
+        note: ${{ inputs.note }}
+        patience: ${{ inputs.patience }}
+        token: ${{ inputs.token }}

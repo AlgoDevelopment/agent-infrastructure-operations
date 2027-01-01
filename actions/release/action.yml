@@ -1,0 +1,28 @@
+name: Release
+description: The release action of common-agent-tools, at the commit that the submodule common-agent-tools is at.
+inputs:
+  config:
+    description: The settings file, from the root of the repository.
+    default: .github/release-lines.toml
+  dry-run:
+    description: Set to "true" to say what would be released and release nothing.
+    default: "false"
+  token:
+    description: A token that may write contents. A check only needs to read them.
+    default: ${{ github.token }}
+outputs:
+  released:
+    description: The tags that this run released, separated by spaces.
+    value: ${{ steps.release.outputs.released }}
+  waiting:
+    description: The tags whose drafts wait for a person, separated by spaces.
+    value: ${{ steps.release.outputs.waiting }}
+runs:
+  using: composite
+  steps:
+    - id: release
+      uses: Level5Factory/common-agent-tools/actions/release@514a4fe618723c6340bce5af138633df04616eb6
+      with:
+        config: ${{ inputs.config }}
+        dry-run: ${{ inputs.dry-run }}
+        token: ${{ inputs.token }}

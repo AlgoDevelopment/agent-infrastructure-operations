@@ -2,19 +2,19 @@
 
 The tools and settings that this organization's repositories share.
 
-- `common-agent-tools/`: [common-agent-tools](https://github.com/Level5Factory/common-agent-tools), a submodule at a pinned commit. Its actions (release, main guard, branch clean-up and others) are used from here.
-
-A workflow checks out this repository with its submodules, at a pinned commit, and calls an action by its local path:
+- `common-agent-tools/`: [common-agent-tools](https://github.com/Level5Factory/common-agent-tools), a submodule at a pinned commit. You run its commands and read its guides from here.
+- `actions/`: small actions that call those of common-agent-tools at the submodule's commit: `release`, `main-guard` and `branch-cleanup`. A repository calls them by commit:
 
 ```yaml
-- uses: actions/checkout@v5
-  with:
-    repository: AlgoDevelopment/agent-tool-configs
-    ref: <commit>
-    path: .agent-tool-configs
-    submodules: true
-    persist-credentials: false
-- uses: ./.agent-tool-configs/common-agent-tools/actions/release
+- uses: AlgoDevelopment/agent-tool-configs/actions/release@<commit>
 ```
 
-To move to a newer version of the tools, update the submodule here in a pull request, then the pinned commit in each workflow.
+GitHub downloads an action without its submodules, so each action here names common-agent-tools and the commit itself. `common-agent-tools/tools/pins.py` keeps those commits equal to the submodule's, and the workflow `pins` checks it on every pull request.
+
+To move to a newer version of the tools:
+
+```sh
+python3 common-agent-tools/tools/pins.py set common-agent-tools main
+```
+
+Then open a pull request here, and after it merges, move the commit that each repository names.
